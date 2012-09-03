@@ -8,3 +8,7 @@ audit.cmischangelog.enabled=true
 ```
 
 2) Restart Alfresco.
+
+---
+
+For more information, see http://wiki.alfresco.com/wiki/CMIS#Enabling_the_Change_Log
