@@ -27,8 +27,8 @@ Client OS:
 <tr><th>OS</th><th>Support</th><th>Testers</th></tr>
 <tr><td>Windows 7 Enterprise</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Windows Vista</td><td><font color="red">NOT TESTED</font></td><td>Please help by inserting your name here and testing!</td></tr>
+<tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
 <tr><td>Linux</td><td><font color="red">CRASH</font></td><td>Please help by fixing <a href="https://bugzilla.xamarin.com/show_bug.cgi?id=2907">Mono bug 2907</a>!</td></tr>
 <tr><td>Mac</td><td><font color="red">CRASH</font></td><td>Please help by fixing <a href="https://bugzilla.xamarin.com/show_bug.cgi?id=2907">Mono bug 2907</a>!</td></tr>
 <tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
-<tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
 </table>
