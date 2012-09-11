@@ -1,3 +1,5 @@
+---
+
 # Common for all platforms
 
 1. Fork https://github.com/nicolas-raoul/CmisSync
