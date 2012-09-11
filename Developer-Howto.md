@@ -11,7 +11,7 @@
 2. Same steps as detailed here: https://github.com/hbons/SparkleShare/blob/master/SparkleShare/Linux/README.md
 3. Run: sparkleshare start
 
-## Importing to Monodevelop
+### Importing to Monodevelop
 
 1. Install Monodevelop
 2. Import SparkleShare/Linux/SparkleShare.sln
