@@ -8,11 +8,9 @@ Welcome to the [CmisSync](http://cmissync.github.com) wiki, feel free to edit mi
 
 ---
 
-# Supported:
+# Currently supported:
 
 CMIS servers:
-
-
 <table>
 <tr><th>CMIS server</th><th>Support</th><th>Online test server available to us</th></tr>
 <tr><td>IBM FileNet P8 Content Manager 5.1.0</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
@@ -22,7 +20,6 @@ CMIS servers:
 </table>
 
 Client OS:
-
 <table>
 <tr><th>OS</th><th>Support</th><th>Testers</th></tr>
 <tr><td>Windows 7 Enterprise</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
