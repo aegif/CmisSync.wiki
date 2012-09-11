@@ -2,8 +2,11 @@
 
 # Common for all platforms
 
-1. Fork https://github.com/nicolas-raoul/CmisSync
-2. Git clone to your local computer.
+1. Install Git
+2. Fork https://github.com/nicolas-raoul/CmisSync
+3. Git clone to your local computer.
+
+If you don't like Git, you can also download the source code as a ZIP file [here](https://github.com/nicolas-raoul/CmisSync/zipball/master).
 
 # On Linux
 
