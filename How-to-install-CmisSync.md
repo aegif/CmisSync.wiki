@@ -1,4 +1,6 @@
-On Windows (Vista or more recent):
+---
+
+## On Windows (Vista or more recent):
 
 1. Install the [.NET Framework 4.5](http://msdn.microsoft.com/en-us/library/5a4x27ek.aspx)
 2. Download the latest `CmisSync_xxx.msi` file from the [Downloads page](https://github.com/nicolas-raoul/CmisSync/downloads).
