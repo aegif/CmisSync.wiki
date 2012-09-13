@@ -1,6 +1,6 @@
 ---
 
-# Common for all platforms
+# Common steps for all platforms
 
 1. Install Git
 2. Fork https://github.com/nicolas-raoul/CmisSync
