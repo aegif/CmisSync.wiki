@@ -1,0 +1,16 @@
+When you add a new folder, CmisSync asks you for an address.  
+What is this address, and where can you find it?
+
+If you can access your documents via the Internet, then:
+
+1. Go to the web page where your documents are shown,
+2. Copy the content of your browser's address bar,
+3. Paste it as the address,
+4. CmisSync will use it to find out what your server is.
+5. If CmisSync can not find out, you will have to ask your administrator: "What is the CMIS adress for the ECM server?"
+
+Here are the CMIS addresses for a few CMIS servers:
+
+* Alfresco: http://server/alfresco/cmisatom
+* IBM FileNet: http://server/p8cmis/resources/Service
+* (please add if you know more)
