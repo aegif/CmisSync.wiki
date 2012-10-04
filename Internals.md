@@ -2,6 +2,16 @@ Users don't need this information, it is here as a reference for developers.
 
 # config.xml
 
+For each CMIS folder:
+* name
+* url
+* repository
+* remoteFolder
+* user
+* password
+
+Full example:
+
 ```
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <sparkleshare>
