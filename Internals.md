@@ -6,7 +6,7 @@ For each CMIS folder:
 * name: a name for this checkout. CmisSync tries to find a good name, but anything is fine except slashes
 * url: CMIS URL
 * repository: id of the CMIS repository to use (there can be several repositories at the same URL)
-* remoteFolder: folder on the repository. With prefix slash.
+* remoteFolder: folder on the repository. With prefix slash but no trailing slash.
 * user
 * password
 
