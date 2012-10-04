@@ -3,10 +3,10 @@ Users don't need this information, it is here as a reference for developers.
 # config.xml
 
 For each CMIS folder:
-* name
-* url
-* repository
-* remoteFolder
+* name: a name for this checkout. CmisSync tries to find a good name, but anything is fine except slashes
+* url: CMIS URL
+* repository: id of the CMIS repository to use (there can be several repositories at the same URL)
+* remoteFolder: folder on the repository. With prefix slash.
 * user
 * password
 
