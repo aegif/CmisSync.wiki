@@ -12,6 +12,8 @@ If you can access your documents via the Internet, then:
 Here are the CMIS addresses for a few CMIS servers (just change the server name or IP address):
 
 * Alfresco: `http://servername/alfresco/cmisatom`
+* EMC Documentum: `http://servername/cmis/resources/`
+* EMC Documentum with emc-cmis-ea.war: `http://servername/emc-cmis-ea/resources/`
 * IBM Connections: `https://servername/files/basic/cmis/my/servicedoc`
 * IBM FileNet: `http://servername/p8cmis/resources/Service`
 * Microsoft SharePoint: `http://servername/_vti_bin/ListData.svc`
