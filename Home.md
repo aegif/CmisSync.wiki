@@ -14,8 +14,8 @@ Welcome to the [CmisSync](http://cmissync.github.com) wiki, feel free to edit mi
 CMIS servers:
 <table>
 <tr><th>CMIS server</th><th>Support</th><th>Online test server available to us</th></tr>
-<tr><td>IBM FileNet P8 Content Manager 5.1.0</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td>Alfresco</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
+<tr><td>IBM FileNet P8 Content Manager 5.1.0</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td>IBM Connections</td><td><font color="red">NOT TESTED</font></td><td>YES</td></tr>
 <tr><td>SharePoint</td><td><font color="red">NOT TESTED</font></td><td>NO - Please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td>Any other CMIS server</td><td><font color="red">NOT TESTED</font></td><td>NO - Please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
