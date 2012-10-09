@@ -6,10 +6,10 @@ If you can access your documents via the Internet, then:
 1. Go to the web page where your documents are shown,
 2. Copy the content of your browser's address bar,
 3. Paste it as the address,
-4. CmisSync will use it to find out what your server is.
-5. If CmisSync can not find out, you will have to ask your administrator: "What is the CMIS adress for the ECM server?"
+4. CmisSync will use this address to guess what your server is.
+5. If CmisSync fails guessing, then you will have to ask your administrator: "What is the CMIS address for the ECM server?"
 
-Here are the CMIS addresses for a few CMIS servers:
+Here are the CMIS addresses for a few CMIS servers (just change the server name or IP address):
 
 * Alfresco: `http://servername/alfresco/cmisatom`
 * IBM Connections: `https://servername/files/basic/cmis/my/servicedoc`
