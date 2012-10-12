@@ -1,11 +1,16 @@
 Welcome to the [CmisSync](http://cmissync.github.com) wiki, feel free to edit mistakes, add you own tips, etc!
 
 ---
-
+User:
 * [[How to install CmisSync]]
-* [[How to enable CMIS' ChangeLog feature on Alfresco]]
-* [[Developer Howto]]
 * [[What address]]
+
+Administrator:
+* [[How to enable CMIS' ChangeLog feature on Alfresco]]
+
+Developer:
+* [[Developer Howto]]
+* [[Internals]]
 
 ---
 
