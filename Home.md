@@ -9,7 +9,8 @@ Administrator:
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
 
 Developer:
-* [[Developer Howto]]
+* [[Getting started with CmisSync development]]
+* [[Unit tests]]
 * [[Internals]]
 
 ---
