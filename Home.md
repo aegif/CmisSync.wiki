@@ -39,7 +39,7 @@ Client OS:
 <tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
 </table>
 
-Special:
+Security:
 <table>
 <tr><th>Environment</th><th>Support</th><th>Testers</th></tr>
 <tr><td>SSL</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
