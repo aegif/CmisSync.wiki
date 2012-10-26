@@ -22,7 +22,7 @@ CMIS servers:
 <tr><th>CMIS server</th><th>Support</th><th>Online test server available to us</th></tr>
 <tr><td>Alfresco</td><td><font color="green">SUPPORTED</font></td><td>YES (Enterprise 4.0.0)</td></tr>
 <tr><td>IBM FileNet</td><td><font color="green">SUPPORTED</font></td><td>YES (P8 Content Manager 5.1.0)</td></tr>
-<tr><td>NemakiWare</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
+<tr><td>NemakiWare</td><td><font color="orange">MOSTLY</font></td><td>YES</td></tr>
 <tr><td>IBM Connections</td><td><font color="red">CRASH</font></td><td>YES - Please help by <a href="http://stackoverflow.com/questions/12816707/ibm-connections-files-cmis-unable-to-find-object-at-path-my-files">solving this problem</a>!</td></tr>
 <tr><td>SharePoint</td><td><font color="red">NOT TESTED</font></td><td>NO - Please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td>Any other CMIS server</td><td><font color="red">NOT TESTED</font></td><td>NO - Please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
@@ -34,7 +34,7 @@ Client OS:
 <tr><td>Windows 7</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Windows Vista</td><td><font color="red">CRASH</font></td><td>Alex. Please help by fixing <a href="https://github.com/nicolas-raoul/CmisSync/issues/36">bug 36</a>!</td></tr>
 <tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
-<tr><td>Linux</td><td><font color="green">NOT UP-TO-DATE</font></td><td>Nicolas Raoul</td></tr>
+<tr><td>Linux</td><td><font color="orange">NOT UP-TO-DATE</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Mac</td><td><font color="red">BUILD PROBLEM</font></td><td>Please help by fixing <a href="https://github.com/hbons/SparkleShare/issues/960">SparkleShare bug 960</a>!</td></tr>
 <tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
 </table>
