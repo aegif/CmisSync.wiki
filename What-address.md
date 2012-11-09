@@ -19,4 +19,5 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * Magnolia: `http://servername/<contextPath>/.magnolia/cmisatom/`
 * Microsoft SharePoint: `http://servername/_vti_bin/ListData.svc`
 * NemakiWare: `http://servername/Nemaki/atom`
+* Nuxeo: `http://servername/nuxeo/atom/cmis`
 * (please add if you know more)
