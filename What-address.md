@@ -16,6 +16,7 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * EMC Documentum with emc-cmis-ea.war: `http://servername/emc-cmis-ea/resources/`
 * IBM Connections: `https://servername/files/basic/cmis/my/servicedoc`
 * IBM FileNet: `http://servername/p8cmis/resources/Service`
+* Magnolia: `http://servername/<contextPath>/.magnolia/cmisatom/`
 * Microsoft SharePoint: `http://servername/_vti_bin/ListData.svc`
 * NemakiWare: `http://servername/Nemaki/atom`
 * (please add if you know more)
