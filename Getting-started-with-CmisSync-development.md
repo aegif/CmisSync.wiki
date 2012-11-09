@@ -8,6 +8,13 @@
 
 If you don't like Git, you can also download the source code as a ZIP file [here](https://github.com/nicolas-raoul/CmisSync/zipball/master).
 
+# On Windows
+
+1. Install [Microsoft Visual C#](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express) (Express version is free)
+2. Open Microsoft Visual C#
+3. Import SparkleShare/Windows/SparkleShare.sln
+4. Debug > Start debugging
+
 # On Linux
 
 1. sudo cp SparkleLib/Cmis/DotCMIS.dll /usr/lib/sparkleshare/
@@ -19,10 +26,3 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 1. Install Monodevelop
 2. Import SparkleShare/Linux/SparkleShare.sln
 3. I haven't found how to make debug work yet, see http://stackoverflow.com/q/11963904
-
-# On Windows
-
-1. Install [Microsoft Visual C#](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express) (Express version is free)
-2. Open Microsoft Visual C#
-3. Import SparkleShare/Windows/SparkleShare.sln
-4. Debug > Start debugging
