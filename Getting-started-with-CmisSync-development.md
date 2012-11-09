@@ -26,3 +26,7 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 1. Install Monodevelop
 2. Import SparkleShare/Linux/SparkleShare.sln
 3. I haven't found how to make debug work yet, see http://stackoverflow.com/q/11963904
+
+# Code explanation
+The synchronization algorithm is in `SparkleLib/Cmis`.  
+CmisSync uses an SQLite database to cache checksums, server-side modification dates, etc, in class `CmisDatabase`.
