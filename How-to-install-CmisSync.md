@@ -13,3 +13,9 @@
 3. Enter the details of your CMIS repository. If you don't know the repository id, you can use [CMIS Explorer](http://code.google.com/p/cmis-explorer) to find out. This part will be made much simpler in the future.
 4. That's all! CmisSync should now be download the folders/files, and will update your local copy with any new content added server-side.
 5. Enjoy the content! Up-syncing is not supported yet. New features are added every day, so [follow us on Twitter](https://twitter.com/CmisSync1) to be informed about the latest developments.
+
+## Troubleshooting
+
+If CmisSync crashes or behaves strangely, please report a bug and join the log file.
+
+The log file can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with your user name).
