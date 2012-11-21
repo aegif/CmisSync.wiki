@@ -16,7 +16,8 @@
 
 ## Troubleshooting
 
-If CmisSync crashes or behaves strangely, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new). Please:
+If CmisSync crashes or behaves strangely, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new).  
+Please:
 
 1) Attach the log file. It can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with your user name).
 
