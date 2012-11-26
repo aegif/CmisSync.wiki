@@ -37,7 +37,7 @@ Client OS:
 <tr><td>Windows Vista</td><td><font color="red">CRASH</font></td><td>Alex. Please help by fixing <a href="https://github.com/nicolas-raoul/CmisSync/issues/36">bug 36</a>!</td></tr>
 <tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
 <tr><td>Linux</td><td><font color="orange">NOT UP-TO-DATE</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Mac</td><td><font color="red">BUILD PROBLEM</font></td><td>Please help by fixing <a href="https://github.com/hbons/SparkleShare/issues/960">SparkleShare bug 960</a>! Kir (Lion), Nicolas (Snow Leopard)</td></tr>
+<tr><td>Mac</td><td><font color="red">NOT FINISHED</font></td><td>Kir (Lion), Nicolas (Snow Leopard)</td></tr>
 <tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
 <tr><td>iOS</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/64">porting</a>?</td></tr>
 </table>
