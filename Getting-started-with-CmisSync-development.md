@@ -22,18 +22,18 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Linux/README.md
 2. Run: sparkleshare start
 
+### Importing to Monodevelop
+
+1. Install Monodevelop
+2. Import SparkleShare/Linux/SparkleShare.sln
+3. I haven't found how to make debug work yet, see http://stackoverflow.com/q/11963904
+
 # On Mac
 
 (Some installation bugs remain, volunteers needed!)
 
 1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Mac/README.md
 2. Run: sparkleshare start
-
-### Importing to Monodevelop
-
-1. Install Monodevelop
-2. Import SparkleShare/Linux/SparkleShare.sln
-3. I haven't found how to make debug work yet, see http://stackoverflow.com/q/11963904
 
 # Source code explanation
 The synchronization algorithm is in `SparkleLib/Cmis`.  
