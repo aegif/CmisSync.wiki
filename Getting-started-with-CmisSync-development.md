@@ -17,9 +17,17 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 
 # On Linux
 
-1. sudo cp SparkleLib/Cmis/DotCMIS.dll /usr/lib/sparkleshare/
-2. Same steps as detailed here: https://github.com/hbons/SparkleShare/blob/master/SparkleShare/Linux/README.md
-3. Run: sparkleshare start
+(Some installation bugs remain, volunteers needed!)
+
+1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Linux/README.md
+2. Run: sparkleshare start
+
+# On Mac
+
+(Some installation bugs remain, volunteers needed!)
+
+1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Mac/README.md
+2. Run: sparkleshare start
 
 ### Importing to Monodevelop
 
