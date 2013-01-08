@@ -1,4 +1,4 @@
-Welcome to the [CmisSync](http://cmissync.github.com) wiki, feel free to edit mistakes, add you own tips, etc!
+Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes, add you own tips, etc!
 
 ---
 User:
