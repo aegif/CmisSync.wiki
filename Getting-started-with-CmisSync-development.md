@@ -17,7 +17,7 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 
 # On Linux
 
-(Some installation bugs remain, volunteers needed!)
+(Some installation bugs remain, volunteers wanted!)
 
 1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Linux/README.md
 2. Run: sparkleshare start
@@ -30,7 +30,7 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 
 # On Mac
 
-(Some installation bugs remain, volunteers needed!)
+(Some installation bugs remain, volunteers wanted!)
 
 1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Mac/README.md
 2. Run: sparkleshare start
