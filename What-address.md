@@ -22,5 +22,5 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * NemakiWare: `http://servername/Nemaki/atom`
 * Nuxeo: `http://servername/nuxeo/atom/cmis`
 * xCMIS: `http://servername/xcmis/rest/cmisatom`
-* Google Drive: `https://cmis.cloudoku.com/atom'
+* Google Drive: `https://cmis.cloudoku.com/atom`
 * (please add if you know more)
