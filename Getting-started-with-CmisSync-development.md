@@ -41,4 +41,4 @@ CmisSync uses an SQLite database to cache checksums, server-side modification da
 The source code contains a lot of comments so it should be explicit. Please let us know if something is lacking.  
 The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-synchronization tool. That explains why you might find references to SparkleShare in the source code.
 
-See also the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync).
+See also the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
