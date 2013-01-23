@@ -19,6 +19,7 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * IBM FileNet: `http://servername/p8cmis/resources/Service`
 * Magnolia: `http://servername/<contextPath>/.magnolia/cmisatom/`
 * Microsoft SharePoint: `http://servername/_vti_bin/ListData.svc`
+* Microsoft SharePoint 2013: `http://servername/cmis/rest/`
 * NemakiWare: `http://servername/Nemaki/atom`
 * Nuxeo: `http://servername/nuxeo/atom/cmis`
 * xCMIS: `http://servername/xcmis/rest/cmisatom`
