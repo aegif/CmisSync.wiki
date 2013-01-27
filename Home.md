@@ -32,6 +32,8 @@ CMIS servers:
 Client OS:
 <table>
 <tr><th>OS</th><th>Support</th><th>Testers</th></tr>
+<tr><td>Windows 8 64bit</td><td><font color="green">SUPPORTED</font></td><td>(reboot needed) Nicolas Raoul</td></tr>
+<tr><td>Windows 8 32bit</td><td><font color="green">SUPPORTED</font></td><td>(reboot needed) Nicolas Raoul</td></tr>
 <tr><td>Windows 7 64bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Windows 7 32bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Windows Vista</td><td><font color="red">CRASH</font></td><td>Alex. Please help by fixing <a href="https://github.com/nicolas-raoul/CmisSync/issues/36">bug 36</a>!</td></tr>
