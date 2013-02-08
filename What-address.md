@@ -18,8 +18,8 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * IBM Connections: `https://servername/files/basic/cmis/my/servicedoc`
 * IBM FileNet: `http://servername/p8cmis/resources/Service`
 * Magnolia: `http://servername/<contextPath>/.magnolia/cmisatom/`
-* Microsoft SharePoint: `http://servername/_vti_bin/ListData.svc`
-* Microsoft SharePoint 2013: `http://servername/cmis/rest/`
+* Microsoft SharePoint 2010: `http://servername/_vti_bin/ListData.svc` (CMIS not available on Foundation)
+* Microsoft SharePoint 2013: `http://servername/cmis/rest/` (CMIS not available on Foundation)
 * NemakiWare: `http://servername/Nemaki/atom`
 * Nuxeo: `http://servername/nuxeo/atom/cmis`
 * xCMIS: `http://servername/xcmis/rest/cmisatom`
