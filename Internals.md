@@ -41,4 +41,4 @@ Here are a few tests that someone should perform to ensure CmisSync can be used 
 - Many files in a single folder
 
 # Upgrading SQLite
-There are dozens of different DLLs for SQLite. The right one like `sqlite-netFx40-static-binary-Win32-2010-1.0.84.0.zip` at the `Precompiled Statically-Linked Binaries for 32-bit Windows (.NET Framework 4.0)` paragraph at http://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki
+There are dozens of different DLLs for SQLite. The right one is like `sqlite-netFx40-static-binary-Win32-2010-1.0.84.0.zip` at the `Precompiled Statically-Linked Binaries for 32-bit Windows (.NET Framework 4.0)` paragraph at http://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki
