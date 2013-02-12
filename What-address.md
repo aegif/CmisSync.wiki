@@ -11,7 +11,8 @@ If you can access your documents via the Internet, then:
 
 Here are the CMIS addresses for a few CMIS servers (just change the server name or IP address):
 
-* Alfresco: `http://servername/alfresco/cmisatom`
+* Alfresco 4.0+: `http://servername/alfresco/cmisatom`
+* Alfresco 3.4: `http://servername/alfresco/service/cmis`
 * EMC Documentum: `http://servername/cmis/resources/`
 * EMC Documentum with emc-cmis-ea.war: `http://servername/emc-cmis-ea/resources/`
 * eXo Platform: `http://servername/xcmis/rest/cmisatom`
