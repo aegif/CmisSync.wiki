@@ -23,7 +23,7 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * Microsoft SharePoint 2013: `http://servername/cmis/rest/` (CMIS not available on Foundation)
 * NemakiWare: `http://servername/Nemaki/atom`
 * Nuxeo: `http://servername/nuxeo/atom/cmis`
-* OpenCMIS Fileshare: `http://servername/fileshare/atom`
+* OpenCMIS FileShare: `http://servername/fileshare/atom`
 * xCMIS: `http://servername/xcmis/rest/cmisatom`
 
 * Google Drive: `https://cmis.cloudoku.com/atom` (third-party gateway)
