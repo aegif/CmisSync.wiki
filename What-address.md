@@ -9,23 +9,23 @@ If you can access your documents via the Internet, then:
 4. CmisSync will use this address to guess what your server is.
 5. If CmisSync fails guessing, then you will have to ask your administrator: "What is the CMIS URL for the ECM server?"
 
-Here are the CMIS addresses for a few CMIS servers (just change the server name or IP address):
+Here are the CMIS addresses for a few CMIS servers (just replace <host> with the server name or IP address and port if necessary):
 
-* Alfresco 4.0+: `http://servername/alfresco/cmisatom`
-* Alfresco 3.4: `http://servername/alfresco/service/cmis`
-* EMC Documentum: `http://servername/cmis/resources/`
-* EMC Documentum with emc-cmis-ea.war: `http://servername/emc-cmis-ea/resources/`
-* eXo Platform: `http://servername/xcmis/rest/cmisatom`
-* IBM Connections: `https://servername/files/basic/cmis/my/servicedoc`
-* IBM FileNet: `http://servername/p8cmis/resources/Service`
-* Magnolia: `http://servername/<contextPath>/.magnolia/cmisatom/`
-* Microsoft SharePoint 2010: `http://servername/_vti_bin/ListData.svc` (CMIS not available on Foundation)
-* Microsoft SharePoint 2013: `http://servername/cmis/rest/` (CMIS not available on Foundation)
-* NemakiWare: `http://servername/Nemaki/atom`
-* Nuxeo: `http://servername/nuxeo/atom/cmis`
-* OpenCMIS FileShare: `http://servername/fileshare/atom`
-* SAP NetWeaver Cloud Document Service: `http://servername/<context>/atom`
-* xCMIS: `http://servername/xcmis/rest/cmisatom`
+* Alfresco 4.0+: `http://<host>/alfresco/cmisatom`
+* Alfresco 3.4: `http://<host>/alfresco/service/cmis`
+* EMC Documentum: `http://<host>/cmis/resources/`
+* EMC Documentum with emc-cmis-ea.war: `http://<host>/emc-cmis-ea/resources/`
+* eXo Platform: `http://<host>/xcmis/rest/cmisatom`
+* IBM Connections: `https://<host>/files/basic/cmis/my/servicedoc`
+* IBM FileNet: `http://<host>/p8cmis/resources/Service`
+* Magnolia: `http://<host>/<contextPath>/.magnolia/cmisatom/`
+* Microsoft SharePoint 2010: `http://<host>/_vti_bin/ListData.svc` (CMIS not available on Foundation)
+* Microsoft SharePoint 2013: `http://<host>/cmis/rest/` (CMIS not available on Foundation)
+* NemakiWare: `http://<host>/Nemaki/atom`
+* Nuxeo: `http://<host>/nuxeo/atom/cmis`
+* OpenCMIS FileShare: `http://<host>/fileshare/atom`
+* SAP NetWeaver Cloud Document Service: `http://<host>/<context>/atom`
+* xCMIS: `http://<host>/xcmis/rest/cmisatom`
 * (please add if you know more)
 
 Not on-premise:
