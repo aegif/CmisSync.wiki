@@ -24,6 +24,7 @@ Here are the CMIS addresses for a few CMIS servers (just change the server name 
 * NemakiWare: `http://servername/Nemaki/atom`
 * Nuxeo: `http://servername/nuxeo/atom/cmis`
 * OpenCMIS FileShare: `http://servername/fileshare/atom`
+* SAP NetWeaver Cloud Document Service: `http://servername/<context>/atom`
 * xCMIS: `http://servername/xcmis/rest/cmisatom`
 * (please add if you know more)
 
