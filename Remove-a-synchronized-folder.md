@@ -7,6 +7,6 @@ Then here is how to stop having it as a synchronized folder:
 2. Go to the parent directory (C:\Users\＜your-username＞\CmisSync).
 3. Exit CmisSync.
 4. Remove the "Marketing" folder (as seen in the screenshot below).
-5. Start CmisSync again.
+5. Start CmisSync again. CmisSync will recognize the removal and automatically stop synchronizing this folder.
 
 ![Remove folder](http://cmissync.com/images/cmissync-remove-synchronized-folder.png)
