@@ -4,7 +4,7 @@ For instance you have left the Marketing team, and you don't need these files an
 Then here is how to stop having it as a synchronized folder:
 
 1. Open the Marketing folder.
-2. Go to the parent directory (C:\Users\<your-username>\CmisSync).
+2. Go to the parent directory (C:\Users\＜your-username＞\CmisSync).
 3. Exit CmisSync.
 4. Remove the "Marketing" folder (as seen in the screenshot below).
 5. Start CmisSync again.
