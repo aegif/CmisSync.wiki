@@ -4,7 +4,7 @@ Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes,
 User:
 * [[How to install CmisSync]]
 * [[What address]]
-* [[Remove a synchronized folder]] ([[ja|同期フォルダーを削除]])
+* [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 
 Administrator:
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
