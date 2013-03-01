@@ -1,4 +1,5 @@
-You had a synchronized folder (for instance "Marketing") but you don't need it anymore?
+You had a synchronized folder (for instance "Marketing") but you don't need it anymore?  
+For instance you changed from the Marketing department to another department, and you don't need these files anymore on your laptop.
 
 Then here is how to stop having it as a synchronized folder:
 
