@@ -50,5 +50,4 @@ Security:
 <tr><th>Environment</th><th>Support</th><th>Testers</th></tr>
 <tr><td>Basic HTTP</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>SSL</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Kerberos</td><td><font color="red">NOT TESTED</font></td><td>Please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your Kerberos-enabled test server!</td></tr>
 </table>
