@@ -4,6 +4,7 @@ Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes,
 User:
 * [[How to install CmisSync]]
 * [[What address]]
+* [[Remove a synchronized folder]]
 
 Administrator:
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
