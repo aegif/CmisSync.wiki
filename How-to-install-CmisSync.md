@@ -20,7 +20,7 @@ If CmisSync crashes or behaves strangely, please [create an issue report here](h
 Please:
 
 1. Attach the log file. It can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with your user name. Note: Configure Windows to show hidden files, otherwise you might not see `AppData`).
-2. Does a "C:\Users\nico\AppData\Roaming\cmissync\xyz.cmissync" file gets created?
+2. Does a `C:\Users\nico\AppData\Roaming\cmissync\xyz.cmissync` file gets created?
 3. What Operating System do you use? (Windows, Mac, Linux) What version? (Vista, 7, ...) 32bit or 64bit?
 4. What CMIS server (product and version) are you using? (if you know)
 
