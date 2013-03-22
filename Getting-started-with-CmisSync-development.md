@@ -41,4 +41,33 @@ CmisSync uses an SQLite database to cache checksums, server-side modification da
 The source code contains a lot of comments so it should be explicit. Please let us know if something is lacking.  
 The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-synchronization tool. That explains why you might find references to SparkleShare in the source code.
 
-See also the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
+# Debugging
+See the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
+
+To make the log appear in Visual Studio, add a TraceAppender (and matching `appender-ref`) to your `<log4net>` configuration in `log_debug.txt`. For instance:
+
+```
+  <log4net>
+    <appender name="CmisSyncFileAppender" type="log4net.Appender.RollingFileAppender">
+      <file value="C:\Users\<<<INSERT YOUR USER HERE>>>\AppData\Roaming\cmissync\debug_log.txt" />
+      <appendToFile value="true" />
+      <rollingStyle value="Size" />
+      <maxSizeRollBackups value="10" />
+      <maximumFileSize value="5MB" />
+      <staticLogFileName value="true" />
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%date [%thread] %-5level %logger [%property{NDC}] - %message%newline" />
+      </layout>
+    </appender>
+    <appender name="TraceAppender" type="log4net.Appender.TraceAppender">
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%d [%t] %-5p %c %m%n"/>
+      </layout>
+    </appender>
+    <root>
+      <level value="ALL" />
+      <appender-ref ref="CmisSyncFileAppender" />
+      <appender-ref ref="TraceAppender"/>
+    </root>
+  </log4net>
+```
