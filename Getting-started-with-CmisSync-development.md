@@ -44,7 +44,7 @@ The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-syn
 # Debugging
 See the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
 
-To make the log appear in Visual Studio, add a TraceAppender (and matching `appender-ref`) to your `<log4net>` configuration in `log_debug.txt`. For instance:
+To make the log appear in Visual Studio, add a TraceAppender (and matching `appender-ref`) to your `<log4net>` configuration in `config.xml`. For instance:
 
 ```
   <log4net>
