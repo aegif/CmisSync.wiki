@@ -36,8 +36,8 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 2. Run: sparkleshare start
 
 # Source code explanation
-The synchronization algorithm is in `SparkleLib/Cmis`.  
-CmisSync uses an SQLite database to cache checksums, server-side modification dates, etc, in `CmisDatabase.cs`.  
+The synchronization algorithm is in `CmisSync.Lib/Sync`.  
+CmisSync uses an SQLite database to cache checksums, server-side modification dates, etc, in `Database.cs`.  
 The source code contains a lot of comments so it should be explicit. Please let us know if something is lacking.  
 The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-synchronization tool. That explains why you might find references to SparkleShare in the source code.
 
