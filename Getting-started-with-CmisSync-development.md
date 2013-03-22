@@ -49,7 +49,7 @@ To make the log appear in Visual Studio, add a TraceAppender (and matching `appe
 ```
   <log4net>
     <appender name="CmisSyncFileAppender" type="log4net.Appender.RollingFileAppender">
-      <file value="C:\Users\<<<INSERT YOUR USER HERE>>>\AppData\Roaming\cmissync\debug_log.txt" />
+      <file value="C:\Users\### INSERT YOUR USERNAME HERE ###\AppData\Roaming\cmissync\debug_log.txt" />
       <appendToFile value="true" />
       <rollingStyle value="Size" />
       <maxSizeRollBackups value="10" />
