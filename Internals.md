@@ -42,3 +42,9 @@ Here are a few tests that someone should perform to ensure CmisSync can be used 
 
 # Upgrading SQLite
 There are dozens of different DLLs for SQLite. The right one is like `sqlite-netFx40-static-binary-Win32-2010-1.0.84.0.zip` at the `Precompiled Statically-Linked Binaries for 32-bit Windows (.NET Framework 4.0)` paragraph at http://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki
+
+# Source code explanation
+The synchronization algorithm is in `CmisSync.Lib/Sync`.  
+CmisSync uses an SQLite database to cache checksums, server-side modification dates, etc, in `Database.cs`.  
+The source code contains a lot of comments so it should be explicit. Please let us know if something is lacking.  
+The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-synchronization tool. That explains why you might find references to SparkleShare in the source code.
