@@ -8,7 +8,7 @@ For each CMIS folder:
 * repository: id of the CMIS repository to use (there can be several repositories at the same URL)
 * remoteFolder: folder on the repository. With prefix slash but no trailing slash.
 * user
-* password
+* hashed password
 
 Full example:
 
