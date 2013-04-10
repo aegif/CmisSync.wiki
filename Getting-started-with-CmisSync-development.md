@@ -35,12 +35,6 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Mac/README.md
 2. Run: sparkleshare start
 
-# Source code explanation
-The synchronization algorithm is in `CmisSync.Lib/Sync`.  
-CmisSync uses an SQLite database to cache checksums, server-side modification dates, etc, in `Database.cs`.  
-The source code contains a lot of comments so it should be explicit. Please let us know if something is lacking.  
-The UI is based on [SparkleShare](http://sparkleshare.org), an excellent Git-synchronization tool. That explains why you might find references to SparkleShare in the source code.
-
 # Debugging
 See the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
 
@@ -71,3 +65,7 @@ To make the log appear in Visual Studio, add a TraceAppender (and matching `appe
     </root>
   </log4net>
 ```
+
+# More
+
+For explanations about the source code, database, XML format, etc, see [[Internals]].
