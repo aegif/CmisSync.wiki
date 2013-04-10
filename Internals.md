@@ -8,7 +8,7 @@ Each synchronized folder has an SQLite database to store metadata (in JSON) and 
 
 The Windows installer is built with WiX.
 
-The synchronization algorithm itself can be found in the [Cmis.Lib/Sync folder](https://github.com/nicolas-raoul/CmisSync/tree/master/CmisSync.Lib/Sync).
+The synchronization algorithm itself can be found in the [Cmis.Lib/Sync folder](https://github.com/nicolas-raoul/CmisSync/tree/master/CmisSync.Lib/Sync) and especially [CrawlStrategy](https://github.com/nicolas-raoul/CmisSync/blob/master/CmisSync.Lib/Sync/CrawlStrategy.cs).
 
 # config.xml
 
