@@ -14,23 +14,42 @@ Full example:
 
 ```
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<sparkleshare>
+<CmisSync>
   <user>
-    <name>Dummy</name>
-    <email>dummy@example.org</email>
+    <name>nraoul</name>
+    <email>Unknown</email>
   </user>
+  <log4net>
+    <appender name="CmisSyncFileAppender" type="log4net.Appender.RollingFileAppender">
+      <file value="C:\Users\nraoul\AppData\Roaming\cmissync\debug_log.txt" />
+      <appendToFile value="true" />
+      <rollingStyle value="Size" />
+      <maxSizeRollBackups value="10" />
+      <maximumFileSize value="5MB" />
+      <staticLogFileName value="true" />
+      <layout type="log4net.Layout.PatternLayout">
+        <conversionPattern value="%date [%thread] %-5level %logger [%property{NDC}] - %message%newline" />
+      </layout>
+    </appender>
+    <root>
+      <level value="DEBUG" />
+      <appender-ref ref="CmisSyncFileAppender" />
+    </root>
+  </log4net>
+  <folders>
+    <folder>
+      <name>s1</name>
+      <path>C:\Users\nraoul\CmisSync\sales</path>
+      <url>http://192.168.0.22:8080/alfresco/cmisatom</url>
+      <repository>7d52d0ed-5108-4dba-8100-48b63b9d3541</repository>
+      <remoteFolder>/Sites/sales/documentLibrary</remoteFolder>
+      <user>nicolas.raoul</user>
+      <password>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAtiSvUCYnDkGdPOuyhiThTwAAAAACAAAAAAAQZgAAAAEAACAAAADexlyLIms+TPKj/w52HwkYjiHXI5JTF3GkFVSr1wZHBgAAAAAOgAAAAAIAACAAAADehsLp6b/ZO+YAUu57xf9kmRqsTYZSZn7hCgNfEXFbdxAAAAAIkBNhEZrtiGnXkugNIuEGQAAAAFQbSOpuPy2/XyTt5nu3CgLoQsVVfIrBF3jfrFs23mgMBlEx6RW1YHgohJYTDgPPYA+MpWY8B/KEBUY7qdIIzok=</password>
+      <pollinterval>5000</pollinterval>
+    </folder>
+  </folders>
   <notifications>True</notifications>
-  <folder>
-    <name>cmisatom (3)</name>
-    <identifier>208b2e3763a0ab08261776e019933fe21e75e1aa</identifier>
-    <url>http://avenue.aegif.jp/alfresco/cmisatom</url>
-    <backend>Cmis</backend>
-    <repository>676bbe8a-b507-419e-99c7-8612a9fead59</repository>
-    <remoteFolder>/Sites/mysite/myfolder</remoteFolder>
-    <user>nicolas.raoul</user>
-    <password>mypassword</password>
-  </folder>
-</sparkleshare>
+</CmisSync>
 ```
 
 # Load tests
