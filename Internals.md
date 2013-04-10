@@ -8,6 +8,8 @@ Each synchronized folder has an SQLite database to store metadata (in JSON) and 
 
 The Windows installer is built with WiX.
 
+The synchronization algorithm itself can be found in the [Cmis.Lib/Sync folder](https://github.com/nicolas-raoul/CmisSync/tree/master/CmisSync.Lib/Sync).
+
 # config.xml
 
 For each CMIS folder:
