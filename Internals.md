@@ -4,7 +4,7 @@ Users don't need this information, it is here as a reference for developers.
 
 CmisSync runs as a single process on the client machine. It has one thread for each synchronized folder.
 
-Each synchronized folder has an SQLite database to store metadata and date/checksum of the last version seen on the server side.
+Each synchronized folder has an SQLite database to store metadata (in JSON) and date/checksum of the last version seen on the server side.
 
 The Windows installer is built with WiX.
 
