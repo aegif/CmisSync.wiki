@@ -2,7 +2,7 @@
 
 # Common steps for all platforms
 
-1. Install Git
+1. Install Git (Windows users: http://windows.github.com)
 2. Fork https://github.com/nicolas-raoul/CmisSync
 3. Git clone to your local computer.
 
