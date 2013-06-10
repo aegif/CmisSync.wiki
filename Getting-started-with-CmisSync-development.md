@@ -19,13 +19,13 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 
 (Some installation bugs remain, volunteers wanted!)
 
-1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/SparkleShare/Linux/README.md
-2. Run: sparkleshare start
+1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/CmisSync/Linux/README.md
+2. Run: cmissync start
 
 ### Importing to Monodevelop
 
 1. Install Monodevelop
-2. Import SparkleShare/Linux/SparkleShare.sln
+2. Import CmisSync/Linux/CmisSync.sln
 3. Debugging [does not seem to work out-of-the-box](http://stackoverflow.com/q/11963904), but debugging from Monodevelop is possible using [this trick](http://stackoverflow.com/a/13740078/226958).
 
 # On Mac
