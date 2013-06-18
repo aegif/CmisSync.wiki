@@ -21,7 +21,7 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 * Magnolia: `http://<host>/<contextPath>/.magnolia/cmisatom/`
 * Microsoft SharePoint 2010: `http://<host>/_vti_bin/ListData.svc` (CMIS not available on Foundation)
 * Microsoft SharePoint 2013: `http://<host>/_vti_bin/cmis/rest?getRepositories` (CMIS not available on Foundation)
-* NemakiWare: `http://<host>/Nemaki/atom`
+* NemakiWare: `http://<host>/Nemaki/atom/bedroom`
 * Nuxeo: `http://<host>/nuxeo/atom/cmis`
 * OpenCMIS FileShare: `http://<host>/fileshare/atom`
 * SAP NetWeaver Cloud Document Service: `http://<host>/<context>/atom`
