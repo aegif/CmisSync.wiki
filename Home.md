@@ -38,7 +38,8 @@ Client OS:
 <tr><td>Windows 8 32bit</td><td><font color="green">SUPPORTED</font></td><td>(reboot needed) Nicolas Raoul</td></tr>
 <tr><td>Windows 7 64bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Windows 7 32bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Windows Vista</td><td><font color="orange">NOT TESTED</font></td><td>Please help us by testing it!</td></tr>
+<tr><td>Windows Vista SP2 or above</td><td><font color="green">NOT TESTED</font></td><td>Nicolas Raoul</td></tr>
+<tr><td>Windows Vista SP1 or below</td><td><font color="red">NOT SUPPORTED</font></td><td>Would need to use a lower .NET</td></tr>
 <tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
 <tr><td>Linux</td><td><font color="orange">NOT UP-TO-DATE</font></td><td>Nicolas Raoul</td></tr>
 <tr><td>Mac</td><td><font color="red">NOT FINISHED</font></td><td>Kir (Lion), Nicolas (Snow Leopard)</td></tr>
