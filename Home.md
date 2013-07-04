@@ -34,16 +34,17 @@ CMIS servers:
 
 Client OS:
 <table>
-<tr><th>OS</th><th>Support</th><th>Testers</th></tr>
-<tr><td>Windows 8 64bit</td><td><font color="green">SUPPORTED</font></td><td>(reboot needed) Nicolas Raoul</td></tr>
-<tr><td>Windows 8 32bit</td><td><font color="green">SUPPORTED</font></td><td>(reboot needed) Nicolas Raoul</td></tr>
-<tr><td>Windows 7 64bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Windows 7 32bit</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Windows Vista SP2 or above</td><td><font color="green">SUPPORTED</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Windows Vista SP1 or below</td><td><font color="red">NOT SUPPORTED</font></td><td>Would need to use a lower .NET</td></tr>
+<tr><th>OS</th><th>Support</th><th>Notes</th></tr>
+<tr><td>Windows 8 64bit</td><td><font color="green">SUPPORTED</font></td><td>Reboot needed</td></tr>
+<tr><td>Windows 8 32bit</td><td><font color="green">SUPPORTED</font></td><td>Reboot needed</td></tr>
+<tr><td>Windows 7 64bit</td><td><font color="green">SUPPORTED</font></td><td></td></tr>
+<tr><td>Windows 7 32bit</td><td><font color="green">SUPPORTED</font></td><td></td></tr>
+<tr><td>Windows Vista SP2 or above</td><td><font color="green">SUPPORTED</font></td><td></td></tr>
+<tr><td>Windows Vista SP1 or below</td><td><font color="red">NOT SUPPORTED</font></td><td>Would need to port CmisSync to a lower .NET</td></tr>
 <tr><td>Windows XP</td><td><font color="red">NOT SUPPORTED</font></td><td>See <a href="https://github.com/nicolas-raoul/CmisSync/issues/29">issue 29</a></td></tr>
-<tr><td>Linux</td><td><font color="orange">NOT UP-TO-DATE</font></td><td>Nicolas Raoul</td></tr>
-<tr><td>Mac</td><td><font color="red">NOT FINISHED</font></td><td>Kir (Lion), Nicolas (Snow Leopard)</td></tr>
+<tr><td>Linux openSUSE</td><td><font color="orange">SOME BUGS</font></td><td></td></tr>
+<tr><td>Linux Ubuntu</td><td><font color="orange">SOME BUGS</font></td><td>Need to <a href="http://www.integratedwebsystems.com/2013/04/install-mono-3-0/">upgrade to Mono 3.x</a></td></tr>
+<tr><td>Mac</td><td><font color="red">NOT FINISHED</font></td><td>Anyone interested in porting?</td></tr>
 <tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
 <tr><td>iOS</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/64">porting</a>?</td></tr>
 </table>
