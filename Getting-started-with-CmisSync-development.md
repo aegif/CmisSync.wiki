@@ -35,6 +35,8 @@ rm -rf ~/CmisSync
 rm -rf ~/.config/cmissync
 ```
 
+(Also valid for Mac)
+
 # On Mac
 
 (Some installation bugs remain, volunteers wanted!)
