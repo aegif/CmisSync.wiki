@@ -13,6 +13,7 @@ Developer:
 * [[Getting started with CmisSync development]]
 * [[Unit tests]]
 * [[Internals]]
+* [[Packaging]]
 
 ---
 
