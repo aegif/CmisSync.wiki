@@ -6,6 +6,7 @@ User:
 * [[What address]]
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[Reset settings]]
+* [[Uninstalling]]
 
 Administrator:
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
