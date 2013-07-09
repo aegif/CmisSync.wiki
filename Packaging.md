@@ -1,0 +1,29 @@
+# Windows
+
+To create a Windows installer package (MSI), install [WiX 3.5](http://wix.sourceforge.net/), restart Windows, go to directory `CmisSync\Windows` and run:
+
+```
+build installer
+```
+
+This will create `CmisSync.msi` in the same directory.
+
+# Linux
+
+# Mac
+
+To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Project</tt> from the menu bar and click <tt>"Create Mac Installer..."</tt>. Make sure to select <tt>Don't link assemblies</tt>.
+
+Save the <tt>CmisSync.app</tt> somewhere. We need to copy some files over:
+
+```
+cp CmisSync/Mac/config CmisSync.app/Contents/MonoBundle/config
+cp /Library/Frameworks/Mono.framework/Versions/Current/lib/libintl.dylib CmisSync.app/Contents/Resources
+```
+
+**Note:** Adjust `CmisSync.app/Contents/Resources` to where you saved the bundle.
+
+Now you have a working bundle that you can run by double-clicking.
+
+# Linux
+
