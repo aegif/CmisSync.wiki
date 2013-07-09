@@ -28,15 +28,6 @@ _Announce: Package maintainers wanted! Redhat, Ubuntu, etc._
 2. Import CmisSync/Linux/CmisSync.sln
 3. Debugging [does not seem to work out-of-the-box](http://stackoverflow.com/q/11963904), but debugging from Monodevelop is possible using [this trick](http://stackoverflow.com/a/13740078/226958).
 
-### Resetting CmisSync settings
-
-```
-rm -rf ~/CmisSync
-rm -rf ~/.config/cmissync
-```
-
-(Also valid for Mac)
-
 # On Mac
 
 (Some installation bugs remain, volunteers wanted!)
