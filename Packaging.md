@@ -8,7 +8,15 @@ build installer
 
 This will create `CmisSync.msi` in the same directory.
 
-# Linux
+# Linux RPM
+
+1. Copy DotCMIS.dll from external location to Extras/
+2. Run `make dist` (this produces a tar.bz2 archive)
+3. Run `rpmbuild -ta cmissync-<version>.tar.bz2`
+
+# Linux DEB
+
+TODO
 
 # Mac
 
@@ -24,6 +32,3 @@ cp /Library/Frameworks/Mono.framework/Versions/Current/lib/libintl.dylib CmisSyn
 **Note:** Adjust `CmisSync.app/Contents/Resources` to where you saved the bundle.
 
 Now you have a working bundle that you can run by double-clicking.
-
-# Linux
-
