@@ -70,7 +70,19 @@ Here are a few tests that someone should perform to ensure CmisSync can be used 
 - Many files in a single folder
 
 # Upgrading SQLite
-There are dozens of different DLLs for SQLite. The right one is like `sqlite-netFx40-static-binary-Win32-2010-1.0.84.0.zip` at the `Precompiled Statically-Linked Binaries for 32-bit Windows (.NET Framework 4.0)` paragraph at http://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki
+There are dozens of different DLLs for SQLite: http://system.data.sqlite.org/index.html/doc/trunk/www/downloads.wiki
+
+Aspects by which they differ, and reasoning behind CmisSync's choice:
+- setup: no because not for developers
+- bundle: no because the page says it is only for legacy, and because incompatible with native library pre-loading feature
+- static: yes because clients may not have the Visual C++ runtime
+- .NET Framework 4.0: because CmisSync code needs at least 4.0
+- native library pre-loading feature: yes because 32bit and 64bit
+- mixed-mode: no because incompatible with native library pre-loading feature
+
+So, the current choice is:
+- sqlite-netFx40-static-binary-Win32-2010-1.0.86.0.zip 
+- sqlite-netFx40-static-binary-x64-2010-1.0.86.0.zip
 
 # Source code explanation
 The synchronization algorithm is in `CmisSync.Lib/Sync`.  
