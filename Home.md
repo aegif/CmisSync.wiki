@@ -28,7 +28,8 @@ CMIS servers:
 <tr><td>IBM FileNet</td><td><font color="green">SUPPORTED</font></td><td>YES (P8 Content Manager 5.1.0)</td></tr>
 <tr><td>NemakiWare</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td>Nuxeo</td><td><font color="green">SUPPORTED</font></td><td>YES (5.4.2, 5.6)</td></tr>
-<tr><td>OpenDataSpace</td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
+<tr><td><a href="http://ods.io/">OpenDataSpace</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
+<tr><td><a href="http://www.graudata.com/english/DataSpace">GRAU Data Space</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td>SharePoint</td><td><font color="green">SUPPORTED</font></td><td>YES (2013 trial), please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td>IBM Connections</td><td><font color="red">CRASH</font></td><td>YES - Please help by <a href="https://issues.apache.org/jira/browse/CMIS-593">solving this problem</a>!</td></tr>
 <tr><td>eXo Platform</td><td><font color="red">CRASH</font></td><td>YES - Please help by <a href="https://issues.apache.org/jira/browse/CMIS-593">solving this problem</a>!</td></tr>
