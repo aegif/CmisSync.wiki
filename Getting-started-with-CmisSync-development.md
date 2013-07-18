@@ -13,7 +13,8 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 1. Install [Microsoft Visual C#](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express) (Express version is free)
 2. Open Microsoft Visual C#
 3. Import CmisSync/Windows/CmisSync.sln
-4. Debug > Start debugging
+4. Press Build **two times** to clear any error.
+5. Debug > Start debugging
 
 # On Linux
 
