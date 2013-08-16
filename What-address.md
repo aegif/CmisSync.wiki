@@ -14,8 +14,8 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 * Alfresco 4.0+: `http://<host>/alfresco/cmisatom`
 * Alfresco 3.4: `http://<host>/alfresco/service/cmis`
 * EMC Documentum: `http://<host>/cmis/resources/`
-* EMC Documentum with emc-cmis-ea.war: `http://<host>/emc-cmis-ea/resources/`
 * EMC Documentum: `http://<host>/emc-cmis/resources/`
+* EMC Documentum with emc-cmis-ea.war: `http://<host>/emc-cmis-ea/resources/`
 * EMC Documentum: `http://<host>/emc-cmis-weblogic/resources/`
 * EMC Documentum: `http://<host>/emc-cmis-wls/resources/`
 * EMC Documentum: `http://<host>/emc-cmis-was61/resources/`
