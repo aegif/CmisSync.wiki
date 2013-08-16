@@ -50,8 +50,8 @@ Client OS:
 <tr><td>Linux openSUSE</td><td><font color="orange">SOME BUGS</font></td><td></td></tr>
 <tr><td>Linux Ubuntu</td><td><font color="orange">SOME BUGS</font></td><td>Need to <a href="http://www.integratedwebsystems.com/2013/04/install-mono-3-0/">upgrade to Mono 3.x</a></td></tr>
 <tr><td>Mac</td><td><font color="red">NOT FINISHED</font></td><td>Anyone interested in porting?</td></tr>
-<tr><td>Android</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
-<tr><td>iOS</td><td><font color="red">NOT SUPPORTED</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/64">porting</a>?</td></tr>
+<tr><td>Android</td><td><font color="red">NOT SUPPORTED YET</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/30">porting</a>?</td></tr>
+<tr><td>iOS</td><td><font color="red">NOT SUPPORTED YET</font></td><td>Anyone interested in <a href="https://github.com/nicolas-raoul/CmisSync/issues/64">porting</a>?</td></tr>
 </table>
 
 Security:
