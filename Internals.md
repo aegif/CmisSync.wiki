@@ -12,13 +12,16 @@ The synchronization algorithm itself can be found in the [Cmis.Lib/Sync folder](
 
 # config.xml
 
-For each CMIS folder:
+CmisSync's config file can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\config.xml` (replace `nico` with your user name. Note: Configure Windows to show hidden files, otherwise you might not see `AppData`).
+
+It contains, for each CMIS folder:
 * name: a name for this checkout. CmisSync tries to find a good name, but anything is fine except slashes
 * url: CMIS URL
 * repository: id of the CMIS repository to use (there can be several repositories at the same URL)
 * remoteFolder: folder on the repository. With prefix slash but no trailing slash.
 * user
 * hashed password
+* poll interval, in milliseconds
 
 Full example:
 
