@@ -7,7 +7,8 @@ To create a Windows installer package (MSI), install [WiX 3.5](http://wix.source
 build installer
 ```
 
-This will create `CmisSync.msi` in the same directory.
+This will create `CmisSync.msi` in the same directory.  
+Rename it to `CmisSync_<version>.msi`.
 
 # Linux RPM
 
