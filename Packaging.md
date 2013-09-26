@@ -1,3 +1,5 @@
+First step for any platform: Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
+
 # Windows
 
 To create a Windows installer package (MSI), install [WiX 3.5](http://wix.sourceforge.net/), restart Windows, go to directory `CmisSync\Windows` and run:
