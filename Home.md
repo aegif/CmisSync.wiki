@@ -9,6 +9,7 @@ User:
 * [[Uninstalling]]
 
 Administrator:
+* [[Improving performance]]
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
 
 Developer:
