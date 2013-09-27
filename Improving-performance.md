@@ -18,6 +18,8 @@ The poll interval is specified in **milliseconds**, for instance:
 * 5 minutes = 300000 milliseconds
 * 6 hours = 21600000 milliseconds
 
+If no <pollinterval> tag exist, create one like this: <pollinterval>300000</pollinterval> just above the next </folder> line.
+
 # Compression
 
 CMIS performance can be improved by enabling CMIS compression.
@@ -34,4 +36,4 @@ When it is implemented, ChangeLog will allow CmisSync to efficiently get the lis
 
 # Local filesystem watcher
 
-CmisSync lets the OS notify it when anything changes in a synchronized folder. This makes CmisSync very efficient in terms of local disk usage. 
+CmisSync lets the OS notify it when anything changes in a synchronized folder. This makes CmisSync very efficient in terms of local disk usage. In rare cases, you might want to disable the watcher, for instance if 
