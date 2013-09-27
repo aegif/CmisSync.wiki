@@ -8,7 +8,7 @@ The default poll interval is 5 seconds. While this is good for tests and environ
 
 Many people use CmisSync to synchronize from different folders or different servers. In such cases, you might want to configure the poll interval differently for each of them. This is possible: The poll interval is configured at this level.
 
-## How to modify the poll interval
+### How to modify the poll interval
 
 With a text editor like Notepad, open the `C:\Users\nico\AppData\Roaming\cmissync\config.xml` file (replace `nico` with your user name. Note: Configure Windows to show hidden files, otherwise you might not see `AppData`).
 
