@@ -12,13 +12,13 @@ Many people use CmisSync to synchronize from different folders or different serv
 
 With a text editor like Notepad, open the `C:\Users\nico\AppData\Roaming\cmissync\config.xml` file (replace `nico` with your user name. Note: Configure Windows to show hidden files, otherwise you might not see `AppData`).
 
-Spot the <folder> tag that defines the synchronized folder you want to tune. Within it, you can see a <pollinterval> tag, probably with the default value of 5000. Change the value to what you want.
+Spot the `<folder>` tag that defines the synchronized folder you want to tune. Within it, you can see a `<pollinterval>` tag, probably with the default value of 5000. Change the value to what you want.
 
 The poll interval is specified in **milliseconds**, for instance:
 * 5 minutes = 300000 milliseconds
 * 6 hours = 21600000 milliseconds
 
-If no <pollinterval> tag exist, create one like this: <pollinterval>300000</pollinterval> just above the next </folder> line.
+If no `<pollinterval>` tag exist, create one like this: `<pollinterval>300000</pollinterval>` just above the next `</folder>` line.
 
 # Compression
 
@@ -36,4 +36,4 @@ When it is implemented, ChangeLog will allow CmisSync to efficiently get the lis
 
 # Local filesystem watcher
 
-CmisSync lets the OS notify it when anything changes in a synchronized folder. This makes CmisSync very efficient in terms of local disk usage. In rare cases, you might want to disable the watcher, for instance if 
+CmisSync lets the OS notify it when anything changes in a synchronized folder. This makes CmisSync very efficient in terms of local disk usage. In rare cases, you might want to disable the watcher, for instance if the server is read-only.
