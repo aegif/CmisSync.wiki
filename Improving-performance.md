@@ -1,4 +1,4 @@
-If used incorrectly, CmisSync might waste CPU on both the client and server. Below are a few tips that might make your CmisSync experience perfect, while avoiding to stress your ECM server. [Aegif](mailto:CmisSync@aegif.jp) provides professional support for CmisSync, we can help you find the strategy that fits your company the best.
+If used incorrectly, CmisSync might waste CPU on both the client and server. Below are a few tips that might make your CmisSync experience perfect, while avoiding to stress your ECM server. [Aegif](mailto:CmisSync@aegif.jp) provides professional support for CmisSync, we can help you find the strategy that fits your company the best, and implement it.
 
 # Poll interval
 
