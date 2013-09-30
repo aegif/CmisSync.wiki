@@ -6,7 +6,7 @@ If used incorrectly, CmisSync might waste CPU on both the client and server. Bel
 
 The default poll interval is 5 seconds. While this is good for tests and environments where you want to get all server changes immediately, it might prove stressful for the server. You might want to modify the setting to:
 * 5 minutes (project collaboration on office files),
-* 6 hours if documents just changes a few times per month (sales material, documentation, records management, archives).
+* 6 hours if documents just change a few times per month (sales material, documentation, records management, archives).
 
 Many people use CmisSync to synchronize from different folders or different servers. In such cases, you might want to configure the poll interval differently for each of them. This is possible: The poll interval is configured at this level.
 
