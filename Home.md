@@ -3,6 +3,7 @@ Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes,
 ---
 User:
 * [[How to install CmisSync]]
+* [Syncing a folder](http://youtu.be/668N8X7k4c4) (video tutorial)
 * [[What address]]
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[Reset settings]]
@@ -17,6 +18,8 @@ Developer:
 * [[Unit tests]]
 * [[Internals]]
 * [[Packaging]]
+
+News: [Forum](http://groups.google.com/group/cmissync), [Twitter](https://twitter.com/CmisSync1), [Google Plus](https://plus.google.com/u/0/102274850626599108196)
 
 ---
 
