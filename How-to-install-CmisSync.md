@@ -8,7 +8,10 @@
 
 ## Usage
 
-[Tutorial for Alfresco](http://cmissync.com/alfresco/)
+[Tutorial for Alfresco](http://cmissync.com/alfresco) ([French](http://cmissync.com/alfresco-fr), [Japanese](http://cmissync.com/alfresco-ja))
+[Tutorial for Nuxeo](http://cmissync.com/nuxeo) ([French](http://cmissync.com/nuxeo-fr))
+[Tutorial for SharePoint](http://cmissync.com/sharepoint)
+[Tutorial for Documentum](http://cmissync.com/documentum)
 
 1. After the setup wizard, you should see a gear-like icon in the tray.
 2. Click on it and choose "Add a CMIS folder..."
