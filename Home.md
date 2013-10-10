@@ -34,7 +34,7 @@ CMIS servers:
 <tr><td><a href="http://www.ibm.com/software/data/content-management/filenet-content-manager/">IBM FileNet</a></td><td><font color="green">SUPPORTED</font></td><td>YES (P8 Content Manager 5.1.0)</td></tr>
 <tr><td><a href="http://technet.microsoft.com/en-us/evalcenter/hh973397.aspx">Microsoft SharePoint</a></td><td><font color="green">SUPPORTED</font></td><td>YES (2013 trial), please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td><a href="http://NemakiWare.com">NemakiWare</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
-<tr><td><a href="http://Nuxeo.com">Nuxeo</a></td><td><font color="green">SUPPORTED</font></td><td>YES (5.4.2, 5.6)</td></tr>
+<tr><td><a href="http://Nuxeo.com">Nuxeo</a></td><td><font color="green">SUPPORTED</font></td><td>YES (5.6 or above)</td></tr>
 <tr><td><a href="http://ods.io/">OpenDataSpace</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td><a href="http://www.ibm.com/developerworks/lotus/products/connections/">IBM Connections</a></td><td><font color="red">CRASH</font></td><td>YES - Please help by <a href="https://issues.apache.org/jira/browse/CMIS-593">solving this problem</a>!</td></tr>
 <tr><td><a href="http://www.exoplatform.com/">eXo Platform</a></td><td><font color="red">CRASH</font></td><td>YES - Please help by <a href="https://issues.apache.org/jira/browse/CMIS-593">solving this problem</a>!</td></tr>
