@@ -7,7 +7,7 @@ If you can access your documents via the Internet, then:
 2. Copy the content of your browser's address bar,
 3. Paste it as the address,
 4. CmisSync will use this address to guess what your server is.
-5. If CmisSync fails guessing, then you will have to ask your administrator: "What is the CMIS URL for the ECM server?"
+5. If CmisSync fails guessing, please ask your administrator: "What is the CMIS URL for the ECM server?"
 
 Here are the CMIS addresses for a few CMIS servers (just replace <host> with the server name or IP address and port if necessary):
 
