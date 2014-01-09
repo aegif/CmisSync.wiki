@@ -7,7 +7,7 @@ First, go to directory `CmisSync\Windows` and modify the version number in `Cmis
 Then, go to the same folder in a command terminal and run:
 
 ```
-build installer
+build
 ```
 
 This will create `CmisSync.msi` in the same directory.  
