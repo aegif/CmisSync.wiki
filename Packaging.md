@@ -12,7 +12,7 @@ Also doable via command line in `CmisSync\Windows`:
 build
 ```
 
-This will create `CmisSync.msi` in the same directory.  
+This will create `CmisSync.msi` in the `Installer\bin\Debug` directory.  
 But not sure how to create the bootstrapper.
 
 # Linux RPM
