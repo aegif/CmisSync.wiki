@@ -1,19 +1,23 @@
-First step for any platform: Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
 # Windows
 
-To create a Windows installer package (MSI), you will need to install [WiX 3.5](http://wix.sourceforge.net/) (restart required).
+To create a Windows installer package (MSI), you will need to install [WiX 3.5](http://wix.sourceforge.net/).
 
-First, go to directory `CmisSync\Windows` and modify the version number in `CmisSync.wxs` too.  
-Then, go to the same folder in a command terminal and run:
+If you have Visual C#, select the "Installer" project and click "Build > Rebuild Installer", then select "InstallerBootstrapper" and click "Build > Rebuild InstallerBootstrapper". A `.exe` has been generated in `CmisSync\Windows\InstallerBootstrapper\bin\Debug`.
+
+## Command-line
+
+Also doable via command line in `CmisSync\Windows`:
 
 ```
 build
 ```
 
 This will create `CmisSync.msi` in the same directory.  
-Rename it to `CmisSync_<version>.msi`.
+But not sure how to create the bootstrapper.
 
 # Linux RPM
+
+Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
 
 1. Copy DotCMIS.dll from external location to Extras/
 2. Run `make dist` (this produces a tar.bz2 archive)
@@ -24,6 +28,8 @@ Rename it to `CmisSync_<version>.msi`.
 TODO
 
 # Mac
+
+Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
 
 To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Project</tt> from the menu bar and click <tt>"Create Mac Installer..."</tt>. Make sure to select <tt>Don't link assemblies</tt>.
 
