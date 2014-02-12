@@ -2,7 +2,7 @@
 
 To create a Windows installer package (MSI), you will need to install [WiX 3.5](http://wix.sourceforge.net/).
 
-If you have Visual C#, select the "Installer" project and click "Build > Rebuild Installer", then select "InstallerBootstrapper" and click "Build > Rebuild InstallerBootstrapper". A `.exe` has been generated in `CmisSync\Windows\InstallerBootstrapper\bin\Debug`.
+If you have Visual C#, rebuild the solution, then select the "Installer" project and click "Build > Rebuild Installer", then select "InstallerBootstrapper" and click "Build > Rebuild InstallerBootstrapper". A `.exe` has been generated in `CmisSync\Windows\InstallerBootstrapper\bin\Debug`.
 
 ## Command-line
 
