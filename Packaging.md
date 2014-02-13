@@ -1,8 +1,10 @@
+First, change the version number: right-click on the CmisSync.Lib project, choose "Properties", then in the "Application" tab click on "Assembly Information..." and increment the "Assembly version".
+
 # Windows
 
 To create a Windows installer package (MSI), you will need to install [WiX 3.5](http://wix.sourceforge.net/).
 
-If you have Visual C#, rebuild the solution, then select the "Installer" project and click "Build > Rebuild Installer", then select "InstallerBootstrapper" and click "Build > Rebuild InstallerBootstrapper". A `.exe` has been generated in `CmisSync\Windows\InstallerBootstrapper\bin\Debug`.
+If you have Visual C#, right-click the "InstallerBootstrapper" project and select "Rebuild". A `.exe` has been generated in `CmisSync\Windows\InstallerBootstrapper\bin\Debug`.
 
 ## Command-line
 
