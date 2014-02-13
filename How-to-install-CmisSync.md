@@ -21,6 +21,8 @@
 
 ## Troubleshooting
 
+If installation fails, please find the installation log and send it to us at CmisSync@aegif.jp The log file can be found inside `AppData\Local\Temp`, for instance `C:\Users\nico\AppData\Local\Temp\CmisSync_20140213135800_0_CmisSync.msi.log` or similar.
+
 If CmisSync crashes or behaves strangely, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new).  
 Please:
 
