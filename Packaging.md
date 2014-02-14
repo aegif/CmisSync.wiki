@@ -1,4 +1,6 @@
-First, change the version number: right-click on the CmisSync.Lib project, choose "Properties", then in the "Application" tab click on "Assembly Information..." and increment the "Assembly version".
+First, right-click on the CmisSync.Lib project, choose "Properties", then in the "Application" tab click on "Assembly Information..." and:
+- Increment the "Assembly version",
+- Generate a new UUID (for instance [here](http://www.uuidgenerator.net/version4)).
 
 # Windows
 
