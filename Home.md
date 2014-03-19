@@ -8,6 +8,7 @@ User:
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[Reset settings]]
 * [[Uninstalling]]
+* [[Command-Line CmisSync on Mac]]
 
 Administrator:
 * [[Improving performance]]
