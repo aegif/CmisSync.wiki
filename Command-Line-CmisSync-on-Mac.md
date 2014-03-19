@@ -1,2 +1,2 @@
 The difference between the Windows version.
-* password obfuscate method.
+* Password obfuscate method.
