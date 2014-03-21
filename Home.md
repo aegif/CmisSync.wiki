@@ -35,7 +35,7 @@ CMIS servers:
 <tr><td><a href="http://ecm.cincom.com/">Cincom ECM</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td><a href="http://www.emc.com/domains/documentum">EMC Documentum</a></td><td><font color="green">SUPPORTED</font></td><td>NO, please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td><a href="http://www.graudata.com/english/DataSpace">GRAU Data Space</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
-<tr><td><a href="http://www.ibm.com/software/data/content-management/filenet-content-manager/">IBM FileNet</a></td><td><font color="green">SUPPORTED</font></td><td>YES (P8 Content Manager 5.1.0)</td></tr>
+<tr><td><a href="http://www.ibm.com/software/data/content-management/filenet-content-manager/">IBM FileNet</a></td><td><font color="green">SUPPORTED</font></td><td>YES (P8 Content Manager 5.1.0, IBM FileNet Content Engine 5.2)</td></tr>
 <tr><td><a href="http://technet.microsoft.com/en-us/evalcenter/hh973397.aspx">Microsoft SharePoint</a></td><td><font color="green">SUPPORTED</font></td><td>YES (2013 trial), please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td><a href="http://NemakiWare.com">NemakiWare</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td><a href="http://Nuxeo.com">Nuxeo</a></td><td><font color="green">SUPPORTED</font></td><td>YES (5.6 or above)</td></tr>
