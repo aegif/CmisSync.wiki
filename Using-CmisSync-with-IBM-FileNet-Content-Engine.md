@@ -9,7 +9,7 @@ In the IBM CMIS for FileNet configuration:
 
 The deploy manually.
 
-*(This tip was contributed by a user on the [forum](https://groups.google.com/d/msg/cmissync/TXTZS1EKmHc/Ln-gprJdFUgJ))*
+*(This tip was received in [this forum post](https://groups.google.com/d/msg/cmissync/TXTZS1EKmHc/Ln-gprJdFUgJ))*
 
 # 2. Configure CmisSync
 
