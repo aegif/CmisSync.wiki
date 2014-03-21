@@ -1,4 +1,4 @@
-CmisSync can be used with IBM FileNet Content Engine.
+CmisSync can be used with IBM FileNet Content Engine.  
 The procedure below has been tested with IBM FileNet Content Engine 5.2, please report success/failure for other versions, thank you!
 
 # 1. Configure IBM FileNet Content Engine
