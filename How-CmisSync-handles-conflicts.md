@@ -9,6 +9,6 @@ Scenario:
 
 CmisSync handles file creation conflicts in a similar way.
 
-<h2>Tip</h2>
+<h3>Tip</h3>
 
 * In most companies, conflicts do not happen often. The probability of conflicts can be decreased considerably by setting up a low sync interval. Aegif can provide you a customized CmisSync installer with out-of-the-box settings adapted to your company.
