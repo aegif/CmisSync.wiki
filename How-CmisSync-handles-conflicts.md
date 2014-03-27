@@ -7,8 +7,8 @@ Scenario:
 5. On UserB's computer, CmisSync renames UserB's `logo.jpg` to `logo.jpg_my-version` and downloads UserA's `logo.jpg`.
 6. UserB now has the two versions, and must merge or decide which one to keep.
 
-In most companies, such conflicts do not happen often.  
+CmisSync handles file creation conflicts in a similar way.
 
-Tip:
+<h2>Tip</h2>
 
-* The probability of conflicts can be decreased considerably by setting up a low sync interval. Aegif can provide you a customized CmisSync installer with out-of-the-box settings adapted to your company.
+* In most companies, conflicts do not happen often. The probability of conflicts can be decreased considerably by setting up a low sync interval. Aegif can provide you a customized CmisSync installer with out-of-the-box settings adapted to your company.
