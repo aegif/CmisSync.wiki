@@ -5,7 +5,7 @@ Here is what happens when you modify a document:
 3. CmisSync uploads the file to the server.
 4. The server (for instance Alfresco) decides whether it should overwrite the document, or create a new version.
 
-As you can see in step 4, CmisSync has no power to decide whether to create a new version or not. If the current behavior does not satisfy you, you must modify the server's configuration.
+As you can see in step 4, CmisSync has no power to decide whether to create a new version or not. If the current behavior does not satisfy you, please modify your server's configuration as detailed below.
 
 # For Alfresco
 
