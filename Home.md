@@ -13,6 +13,7 @@ User:
 
 Administrator:
 * [[Improving performance]]
+* [[Making each change a new version]]
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
 * [[Using CmisSync with IBM FileNet Content Engine]]
 
