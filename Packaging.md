@@ -1,6 +1,6 @@
 First, right-click on the CmisSync.Lib project, choose "Properties", then in the "Application" tab click on "Assembly Information..." and:
 - Increment the "Assembly version",
-- Generate a new UUID (for instance [here](http://www.guidgenerator.com) select Uppercase).
+- Generate a new UUID (for instance [here](https://duckduckgo.com/?q=uuid)).
 
 # Windows
 
