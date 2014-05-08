@@ -1,6 +1,6 @@
 First, right-click on the CmisSync.Lib project, choose "Properties", then in the "Application" tab click on "Assembly Information..." and:
 - Increment the "Assembly version",
-- Generate a new UUID (for instance [here](https://duckduckgo.com/?q=uuid)).
+- Generate a new GUID (for instance [here](https://duckduckgo.com/?q=guid)).
 
 # Windows
 
