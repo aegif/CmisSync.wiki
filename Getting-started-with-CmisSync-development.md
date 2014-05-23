@@ -3,7 +3,7 @@
 # Common steps for all platforms
 
 1. Install Git (Windows users: http://windows.github.com)
-2. Fork https://github.com/nicolas-raoul/CmisSync
+2. Fork https://github.com/aegif/CmisSync
 3. Git clone to your local computer.
 
 If you don't like Git, you can also download the source code as a ZIP file [here](https://github.com/nicolas-raoul/CmisSync/zipball/master).
@@ -20,7 +20,7 @@ If you don't like Git, you can also download the source code as a ZIP file [here
 
 _Announce: Package maintainers wanted! Redhat, Ubuntu, etc._
 
-1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/CmisSync/Linux/README.md
+1. Install as described here: https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
 2. Run: cmissync start
 
 ### Importing to Monodevelop
@@ -33,11 +33,11 @@ _Announce: Package maintainers wanted! Redhat, Ubuntu, etc._
 
 (Some installation bugs remain, volunteers wanted!)
 
-1. Install as described here: https://github.com/nicolas-raoul/CmisSync/blob/master/CmisSync/Mac/README.md
+1. Install as described here: https://github.com/aegif/CmisSync/blob/master/CmisSync/Mac/README.md
 2. Run: cmissync start
 
 # Debugging
-See the "Troubleshooting" section of [this page](https://github.com/nicolas-raoul/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
+See the "Troubleshooting" section of [this page](https://github.com/aegif/CmisSync/wiki/How-to-install-CmisSync), and [[Internals]].
 
 To make the log appear in Visual Studio, add a TraceAppender (and matching `appender-ref`) to your `<log4net>` configuration in `config.xml`. For instance:
 
