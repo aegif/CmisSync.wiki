@@ -3,6 +3,7 @@ Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes,
 ---
 User:
 * [[How to install CmisSync]]
+* [[Hot to install CmisSync(Mac)]]
 * [Syncing a folder](http://youtu.be/668N8X7k4c4) (video tutorial)
 * [[What address]]
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
