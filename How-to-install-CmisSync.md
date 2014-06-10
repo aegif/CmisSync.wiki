@@ -50,7 +50,3 @@ If you want to reset everything locally, so that you can start again from scratc
 3. Delete all of the files in the `C:\Users\nico\AppData\Roaming\cmissync\` folder (replace `nico` with your user name).
 4. Start CmisSync.
 5. You now have zero remote folders configured. Use the "Add remote folder" menu to add some.
-
-## On Mac
-
-The log file can usually be found at `/Users/nico/.config/cmissync/debug_log.txt` (replace nico with your user name).
