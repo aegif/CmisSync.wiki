@@ -10,4 +10,4 @@ If you installed CmisSync from source, go to the source directory and run: `sudo
 
 ### Mac
 
-Simply remove the CmisSync bundle.
+Simply remove the CmisSync.app bundle.
