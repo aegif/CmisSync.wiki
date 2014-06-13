@@ -2,7 +2,7 @@ Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes,
 
 ---
 User:
-* [[How to install CmisSync]]
+* [[How to install CmisSync]]([[ja|インストール方法]])
 * [[Hot to install CmisSync(Mac)]]
 * [Syncing a folder](http://youtu.be/668N8X7k4c4) (video tutorial)
 * [[What address]]
