@@ -3,8 +3,7 @@
 ## On Windows (Vista or more recent):
 
 1. Install the [.NET Framework 4.5](http://msdn.microsoft.com/en-us/library/5a4x27ek.aspx)
-2. Download the latest `CmisSync_xxx.exe` file from the [Downloads page](http://code.google.com/p/cmissync/downloads).
-3. Run the downloaded file.
+2. Download CmisSync for Windows at http://CmisSync.com and install it
 
 ## Usage
 
