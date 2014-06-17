@@ -3,9 +3,9 @@
 ## On Mac (OS X 10.8 or more recent):
 
 1. Install the [MonoRuntime](http://download.mono-project.com/archive/3.4.0/macos-10-x86/MonoFramework-MRE-3.4.0.macos10.xamarin.x86.pkg).
-2. Download the latest `CmisSync_xxx.dmg` file from the [Downloads page](https://bitbucket.org/Nicolas_Raoul/cmissync/downloads).
+2. Download CmisSync for Mac OS X at http://CmisSync.com
 3. Open the downloaded file, and copy the `CmisSync.app` to `Applications` folder.
-4. Run the `CmisSync.app`.
+4. Run `CmisSync.app`.
 
 ## Usage
 
