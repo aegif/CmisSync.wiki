@@ -9,7 +9,7 @@ User:
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[How CmisSync handles conflicts]]
 * [[Reset settings]]
-* [[Uninstalling]]([[ja|アンインストール]])
+* [[Uninstalling]] ([[ja|アンインストール]])
 * [[Command-Line CmisSync on Mac]]
 
 Administrator:
