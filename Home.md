@@ -5,7 +5,7 @@ User:
 * [[How to install CmisSync]] ([[ja|インストール方法]])
 * [[How to install CmisSync on Mac OS X]]
 * [Syncing a folder](http://youtu.be/668N8X7k4c4) (video tutorial)
-* [[What address]]
+* [[What address]] ([[ja|CMISサーバーのアドレス]])
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[How CmisSync handles conflicts]]
 * [[Reset settings]]
