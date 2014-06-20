@@ -16,4 +16,4 @@ It is a good idea to solve conflicts as soon as possible. If another conflict ha
 
 <h3>Tip</h3>
 
-* In most companies, conflicts do not happen often. The probability of conflicts can be decreased considerably by setting up a low sync interval. Aegif can provide you a customized CmisSync installer with out-of-the-box settings adapted to your company.
+* In most companies, conflicts do not happen often. The probability of conflicts can be decreased considerably by setting up a small sync interval. Aegif can provide you a customized CmisSync installer with out-of-the-box settings adapted to your company.
