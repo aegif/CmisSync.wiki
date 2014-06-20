@@ -3,7 +3,7 @@ Scenario:
 1. Both UserA and UserB synchronize the file `logo.jpg`.
 2. Both UserA and UserB go offline, and edit `logo.jpg` while offline.
 3. UserA goes back online. CmisSync uploads UserA's version of `logo.jpg` to the server.
-4. UserB goes back online. CmisSync tries to uploads UserA's version of `logo.jpg` to the server, but realizes that the file has been updated by UserA already.
+4. UserB goes back online. CmisSync tries to uploads UserB's version of `logo.jpg` to the server, but realizes that the file has been updated by UserA already.
 5. On UserB's computer, CmisSync renames UserB's `logo.jpg` to `logo.jpg_UserB-version` and downloads UserA's `logo.jpg`.
 
 CmisSync handles file creation conflicts in a similar way.
