@@ -7,7 +7,7 @@ User:
 * [Syncing a folder](http://youtu.be/668N8X7k4c4) (video tutorial)
 * [[What address]] ([[ja|CMISサーバーのアドレス]])
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
-* [[How CmisSync handles conflicts]]
+* [[How CmisSync handles conflicts]] ([[ja|CmisSyncはコンフリクトをどのように処理するか]])
 * [[Reset settings]]
 * [[Uninstalling]] ([[ja|アンインストール]])
 * [[Command-Line CmisSync on Mac]]
