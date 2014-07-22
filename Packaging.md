@@ -46,9 +46,9 @@ To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused
 Now you have a working bundle <tt>"CmisSync/bin/CmisSync.app"</tt> that you can run by double-clicking.
 
 
-To create the dmg file, execute the below commands.
+To create the dmg package file, execute the below commands.
 ```
 cp CmisSync/build
 ./dmg-creator.sh ../bin/CmisSync.app
 ```
-Now you have a dmg package in <tt>"CmisSync/bin/CmisSync.dmg"</tt>.
+Now you have a dmg package file in <tt>"CmisSync/bin/CmisSync.dmg"</tt>.
