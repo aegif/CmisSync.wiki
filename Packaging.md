@@ -39,17 +39,16 @@ TODO
 
 # Mac
 
-Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
+Modify the version number in `CmisSync/CmisSync/Mac/info.plist`.
 
-To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Project</tt> from the menu bar and click <tt>"Create Mac Installer..."</tt>. Make sure to select <tt>Don't link assemblies</tt>.
+To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Build</tt> from the menu bar and click <tt>"Build All"</tt>.
 
-Save the <tt>CmisSync.app</tt> somewhere. We need to copy some files over:
+Now you have a working bundle <tt>"CmisSync/bin/CmisSync.app"</tt> that you can run by double-clicking.
 
+
+To create the dmg file, execute the below commands.
 ```
-cp CmisSync/Mac/config CmisSync.app/Contents/MonoBundle/config
-cp /Library/Frameworks/Mono.framework/Versions/Current/lib/libintl.dylib CmisSync.app/Contents/Resources
+cp CmisSync/build
+./dmg-creator.sh ../bin/CmisSync.app
 ```
-
-**Note:** Adjust `CmisSync.app/Contents/Resources` to where you saved the bundle.
-
-Now you have a working bundle that you can run by double-clicking.
+Now you have a dmg package in <tt>"CmisSync/bin/CmisSync.dmg"</tt>.
