@@ -48,7 +48,7 @@ Now you have a working bundle <tt>"CmisSync/bin/CmisSync.app"</tt> that you can 
 
 To create the dmg package file, execute the commands below:
 ```
-cp CmisSync/build
+cd CmisSync/build
 ./dmg-creator.sh ../bin/CmisSync.app
 ```
 Now you have a dmg package file in <tt>"CmisSync/bin/CmisSync.dmg"</tt>.
