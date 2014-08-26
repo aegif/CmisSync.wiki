@@ -13,6 +13,7 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 
 * Alfresco 4.0+: `http://<host>/alfresco/cmisatom`
 * Alfresco 3.4: `http://<host>/alfresco/service/cmis`
+* Cincom ECM 2.1: `http://<host>:7070/cmis-connector/atom/cincom-ecm`
 * EMC Documentum: `http://<host>/cmis/resources/`
 * EMC Documentum: `http://<host>/emc-cmis/resources/`
 * EMC Documentum with emc-cmis-ea.war: `http://<host>/emc-cmis-ea/resources/`
