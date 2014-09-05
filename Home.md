@@ -25,7 +25,7 @@ Developer:
 * [[Internals]]
 * [[Packaging]]
 
-News: [Forum](http://groups.google.com/group/cmissync), [Twitter](https://twitter.com/CmisSync1), [Google Plus](https://plus.google.com/u/0/102274850626599108196)
+News: [Forum](http://groups.google.com/group/cmissync), [Twitter](https://twitter.com/CmisSync1), [Google Plus](https://plus.google.com/u/0/102274850626599108196), [Facebook](https://www.facebook.com/CmisSync)
 
 ---
 
