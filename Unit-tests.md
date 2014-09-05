@@ -11,15 +11,19 @@ It is also always a good idea to test manually:
 
 - On the server:
     - At the root of the synchronized folder:
-        - Create/Rename/Delete folder
-        - Create/Rename/Modify/Delete file
+        - Create/Rename/Modify/Delete a file
+        - Create/Rename/Delete a folder
+        - Delete a folder containing a folder and a file
     - In a subfolder of the synchronized folder:
-        - Create/Rename/Delete folder
-        - Create/Rename/Modify/Delete file
+        - Create/Rename/Modify/Delete a file
+        - Create/Rename/Delete a folder
+        - Delete a folder containing a folder and a file
 - On the local client computer:
     - At the root of the synchronized folder:
-        - Create/Rename/Delete folder
-        - Create/Rename/Modify/Delete file
+        - Create/Rename/Modify/Delete a file
+        - Create/Rename/Delete a folder
+        - Delete a folder containing a folder and a file
     - In a subfolder of the synchronized folder:
-        - Create/Rename/Delete folder
-        - Create/Rename/Modify/Delete file
+        - Create/Rename/Modify/Delete a file
+        - Create/Rename/Delete a folder
+        - Delete a folder containing a folder and a file
