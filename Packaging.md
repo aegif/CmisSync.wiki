@@ -39,7 +39,7 @@ TODO
 
 # Mac
 
-Modify the version number in `CmisSync/CmisSync/Mac/info.plist`.
+If needed, modify the version number by changing `AssemblyVersion` and `Guid` in `CmisSync.Lib/Properties/AssemblyInfo.cs`, then rebuild as explained in the [CmisSync Mac README](https://github.com/aegif/CmisSync/blob/master/CmisSync/Mac/README.md).
 
 To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Build</tt> from the menu bar and click <tt>"Build All"</tt>.
 
