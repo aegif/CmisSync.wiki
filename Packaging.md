@@ -43,12 +43,12 @@ If needed, modify the version number by changing `AssemblyVersion` and `Guid` in
 
 To create the <tt>CmisSync.app</tt> Mac bundle, make sure the project is focused in Monodevelop, select <tt>Build</tt> from the menu bar and click <tt>"Build All"</tt>.
 
-Now you have a working bundle <tt>"CmisSync/bin/CmisSync.app"</tt> that you can run by double-clicking.
+Now you have a working bundle <tt>"bin/CmisSync.app"</tt> that you can run by double-clicking.
 
 
-To create the dmg package file, execute the commands below:
+To create a dmg package file, execute the commands below:
 ```
 cd CmisSync/build
 ./dmg-creator.sh ../bin/CmisSync.app
 ```
-Now you have a dmg package file in <tt>"CmisSync/bin/CmisSync.dmg"</tt>.
+Now you have a dmg package file in <tt>"bin/CmisSync.dmg"</tt>.
