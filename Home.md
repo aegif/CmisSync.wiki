@@ -34,7 +34,7 @@ News: [Forum](http://groups.google.com/group/cmissync), [Twitter](https://twitte
 CMIS servers:
 <table>
 <tr><th>CMIS server</th><th>Support</th><th>Online test server available to us</th></tr>
-<tr><td><a href="http://alfresco.com">Alfresco</a></td><td><font color="green">SUPPORTED</font></td><td>YES (Enterprise 4.2)</td></tr>
+<tr><td><a href="http://alfresco.com">Alfresco</a> 4.2+</td><td><font color="green">SUPPORTED</font></td><td>YES (Enterprise 4.2)</td></tr>
 <tr><td><a href="http://ecm.cincom.com/">Cincom ECM</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
 <tr><td><a href="http://www.emc.com/domains/documentum">EMC Documentum</a></td><td><font color="green">SUPPORTED</font></td><td>NO, please help by giving <a href="mailto:CmisSync@aegif.jp">us</a> a URL/user/password to your test server!</td></tr>
 <tr><td><a href="http://www.graudata.com/english/DataSpace">GRAU Data Space</a></td><td><font color="green">SUPPORTED</font></td><td>YES</td></tr>
