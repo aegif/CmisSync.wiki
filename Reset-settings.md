@@ -1,5 +1,6 @@
 ### How to reset CmisSync settings on Windows
 
+0. Stop CmisSync
 1. Open your home folder in Windows Explorer (for instance `C:\Users\Nicolas`)
 2. Delete the folder called `CmisSync`
 3. Navigate to `C:\Users\Nicolas\AppData\Roaming\cmissync` (it is hidden by default, so you have to [show hidden files](http://windows.microsoft.com/en-us/windows-vista/show-hidden-files))
@@ -8,7 +9,9 @@
 
 ### How to reset CmisSync settings on Mac/Linux
 
-Delete the `~/CmisSync` and `~/.config/cmissync` directories.  
+First, stop CmisSync.
+
+Then delete the `~/CmisSync` and `~/.config/cmissync` directories.  
 You can do this via a file explorer, or by typing the following commands in a terminal:
 
 ```
