@@ -21,7 +21,7 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 * EMC Documentum: `http://<host>/emc-cmis-wls/resources/`
 * EMC Documentum: `http://<host>/emc-cmis-was61/resources/`
 * EMC Documentum: `http://<host>/emc-cmis-wls1030/resources/`
-* eXo Platform: `http://<host>/xcmis/rest/cmisatom`
+* eXo Platform: `http://<host>/portal/rest/cmisatom`
 * IBM Connections: `https://<host>/files/basic/cmis/my/servicedoc`
 * IBM FileNet: `http://<host>/p8cmis/resources/Service`
 * Magnolia: `http://<host>/<contextPath>/.magnolia/cmisatom/`
