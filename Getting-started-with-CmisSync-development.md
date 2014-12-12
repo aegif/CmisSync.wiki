@@ -7,9 +7,8 @@
 3. Git clone to your local computer.
 4. Initialize git submodule (OpenDataSpaceDotCMIS) and fetch the data.
 ```
-    cd Extras/OpenDataSpaceDotCMIS/
-    git submodule init
-    git submodule update
+git submodule init
+git submodule update
 ```
 
 If you don't like Git, you can also download the source code as a ZIP file [here](https://github.com/nicolas-raoul/CmisSync/zipball/master).
