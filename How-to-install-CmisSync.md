@@ -13,6 +13,8 @@
 * [Tutorial for SharePoint](http://cmissync.com/sharepoint)
 * [Tutorial for Documentum](http://cmissync.com/documentum)
 
+test
+
 1. After the setup wizard, you should see a gear-like icon in the tray.
 2. Click on it and choose "Add a CMIS folder..."
 3. Enter the details of your CMIS repository. If you don't know the repository id, you can use [CMIS Explorer](http://code.google.com/p/cmis-explorer) to find out. This part will be made much simpler in the future.
