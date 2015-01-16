@@ -13,11 +13,13 @@
 * [Tutorial for SharePoint](http://cmissync.com/sharepoint)
 * [Tutorial for Documentum](http://cmissync.com/documentum)
 
-test
+General tutorial:
 
-1. After the setup wizard, you should see a gear-like icon in the tray.
-2. Click on it and choose "Add a CMIS folder..."
-3. Enter the details of your CMIS repository. If you don't know the repository id, you can use [CMIS Explorer](http://code.google.com/p/cmis-explorer) to find out. This part will be made much simpler in the future.
+1. After the setup wizard, you should see a red dog icon in the tray.
+2. Right-click on it and choose "Add a remote folder..."
+3. Enter the CMIS URL of your document server. If you don't know the CMIS URL, ask it to your server administrator.
+4. Choose the remote folder you want to sync.
+5. Choose where on the local disk you want to sync it to.
 4. That's all! CmisSync should now start syncing.
 5. Enjoy the content! New features are added every day, so [follow us on Twitter](https://twitter.com/CmisSync1) to be informed about the latest developments.
 
