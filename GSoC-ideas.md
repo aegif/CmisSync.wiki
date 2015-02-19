@@ -18,7 +18,7 @@ Impact:
 - XML configuration
 - UI elements to set the configuration, and maybe even change it live.
 
-# Idea 3: Lower electricity/network consumption
+# Idea 3: Lower electricity consumption
 
 Usage of CmisSync can put quite a load on both client computers and servers, in terms of CPU usage and network usage. A greener CmisSync would definitely be a great thing.
 
