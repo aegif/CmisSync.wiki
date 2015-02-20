@@ -26,3 +26,4 @@ Improvement points:
 
 - Use the ChangeLog feature of the CMIS protocol to reduce the number of requests.
 - Adapt sync frequency to changes frequency
+- Option to not sync when on metered connection
