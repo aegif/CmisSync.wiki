@@ -27,3 +27,14 @@ Improvement points:
 - Use the ChangeLog feature of the CMIS protocol to reduce the number of requests.
 - Adapt sync frequency to changes frequency
 - Option to not sync when on metered connection
+
+# Idea 4: Port to Android
+
+Syncing with Android is a frequently requested feature.
+
+Tasks:
+- Investigate and select an Open Source (or at least free) toolset for running C# on Android
+- Create a test application
+- Integrate the CmisSync library to create a no-UI synchronization app (XML configuration)
+- Add UI notification elements
+- Add UI configuration elements
