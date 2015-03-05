@@ -11,7 +11,8 @@ If you can access your documents via the Internet, then:
 
 Here are the CMIS addresses for a few CMIS servers (just replace <host> with the server name or IP address and port if necessary):
 
-* Alfresco 4.0+: `http://<host>/alfresco/cmisatom`
+* Alfresco 4.2 and later: `http://<host>/alfresco/api/-default-/public/cmis/versions/1.1/atom`
+* Alfresco 4.0 and 4.1: `http://<host>/alfresco/cmisatom`
 * Alfresco 3.4: `http://<host>/alfresco/service/cmis`
 * Cincom ECM 2.1: `http://<host>:7070/cmis-connector/atom/cincom-ecm`
 * EMC Documentum: `http://<host>/cmis/resources/`
