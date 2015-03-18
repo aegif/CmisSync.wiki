@@ -2,6 +2,10 @@ If used incorrectly, CmisSync might waste CPU on both the client and server. Bel
 
 [Aegif](mailto:CmisSync@aegif.jp) provides [professional support for CmisSync](http://cmissync.com/#plan), we can help you find the strategy that fits your company the best, and implement it.
 
+# ChangeLog
+
+ChangeLog allows CmisSync to efficiently get the list of recent server-side changes, removing the need to crawl. If you use Alfresco, please [[How to enable CMIS' ChangeLog feature on Alfresco|enable CMIS' ChangeLog feature]] as soon as possible. On [NemakiWare](http://NemakiWare.com), it is enabled by default. Unfortunately, not all servers support ChangeLog.
+
 # Poll interval
 
 The default poll interval is 5 seconds. While this is good for tests and environments where you want to get all server changes immediately, it might prove stressful for the server. You might want to modify the setting to:
@@ -31,10 +35,6 @@ Instructions for Alfresco: http://wiki.alfresco.com/wiki/CMIS#Compression
 The instructions above apply for other Tomcat-based servers.
 
 For non-Tomcat-based servers: please send us an email and we will add your instructions/tips here!
-
-# ChangeLog
-
-When it is implemented, ChangeLog will allow CmisSync to efficiently get the list of recent server-side changes, removing the need to crawl. Unfortunately, not all servers support ChangeLog. See [[how to enable CMIS' ChangeLog feature on Alfresco]].
 
 # Local filesystem watcher
 
