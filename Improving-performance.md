@@ -4,7 +4,11 @@ If used incorrectly, CmisSync might waste CPU on both the client and server. Bel
 
 # ChangeLog
 
-ChangeLog allows CmisSync to efficiently get the list of recent server-side changes, removing the need to crawl. If you use Alfresco, please [[enable Alfresco's ChangeLog feature|How to enable CMIS' ChangeLog feature on Alfresco]] as soon as possible. On [NemakiWare](http://NemakiWare.com), it is enabled by default. Unfortunately, not all servers support ChangeLog.
+ChangeLog allows CmisSync to efficiently get the list of recent server-side changes, removing the need to crawl.
+
+- If you use Alfresco, please [[enable Alfresco's ChangeLog feature|How to enable CMIS' ChangeLog feature on Alfresco]] as soon as possible.
+- On [NemakiWare](http://NemakiWare.com), it is enabled by default.
+- Unfortunately, not all CMIS servers support ChangeLog. Please [let us know](mailto:CmisSync@aegif.jp) about ChangeLog on other servers.
 
 # Poll interval
 
