@@ -40,7 +40,7 @@ Please:
 4. What CMIS server (product and version) are you using? (if you know)
 5. What version of CmisSync are you using? You can find out in "Control panel > Uninstall a program" or in the CmisSync "About" window:
 
-![Show CmisSync version](http://i.imgur.com/PrLV4hI.png)
+![Show CmisSync version](http://i.imgur.com/PNndhdT.png)
 
 Thanks a lot for helping improve CmisSync!
 
