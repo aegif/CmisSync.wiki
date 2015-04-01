@@ -38,6 +38,9 @@ Please:
 2. Does a `C:\Users\nico\AppData\Roaming\cmissync\xyz.cmissync` file gets created?
 3. What Operating System do you use? (Windows, Mac, Linux) What version? (Vista, 7, ...) 32bit or 64bit?
 4. What CMIS server (product and version) are you using? (if you know)
+5. What version of CmisSync are you using? You can find out in "Control panel > Uninstall a program" or in the CmisSync "About" window:
+
+![Show CmisSync version](http://i.imgur.com/PrLV4hI.png)
 
 Thanks a lot for helping improve CmisSync!
 
