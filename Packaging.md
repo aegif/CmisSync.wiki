@@ -27,8 +27,8 @@ But not sure how to create the bootstrapper.
 
 # Linux RPM
 
-Modify the version number in `CmisSync/CmisSync.Lib/StaticDefines.cs`.
-
+1. Modify the version number in `configure.ac`.
+2. [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)
 1. Copy DotCMIS.dll from external location to Extras/
 2. Run `make dist` (this produces a tar.bz2 archive)
 3. Run `rpmbuild -ta cmissync-<version>.tar.bz2`
