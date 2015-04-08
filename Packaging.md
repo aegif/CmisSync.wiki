@@ -51,7 +51,7 @@ mkdir usr/local/share
 cp -r /usr/local/share/cmissync/ usr/local/share/
 mkdir usr/local/share/applications
 cp /usr/local/share/applications/cmissync.desktop usr/local/share/applications/
-cp -r build/DEBIAN .
+cp -r ../build/DEBIAN .
 cd ..
 ```
 
