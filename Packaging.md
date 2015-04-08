@@ -35,11 +35,12 @@ But not sure how to create the bootstrapper.
 
 # Linux DEB
 
-Based on http://ubuntuforums.org/showthread.php?t=910717
+Based on http://ubuntuforums.org/showthread.php?t=910717  
 TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even better build from Debian source package
 
 Build CmisSync normally, including `make install`, then copy all installed files:
 
+```
 mkdir cmissync_2.0-0
 cd cmissync_2.0-0
 mkdir -p usr/local/bin
@@ -52,6 +53,7 @@ mkdir usr/local/share/applications
 cp /usr/local/share/applications/cmissync.desktop usr/local/share/applications/
 cp -r build/DEBIAN .
 cd ..
+```
 
 Then update the version number in DEBIAN/control and run:
 
