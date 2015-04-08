@@ -55,7 +55,7 @@ cp -r ../build/DEBIAN .
 cd ..
 ```
 
-Then update the version number in DEBIAN/control and run:
+Then update the version number in `cmissync_2.0-0/DEBIAN/control` and run:
 
 dpkg-deb --build cmissync_2.0-0
 
