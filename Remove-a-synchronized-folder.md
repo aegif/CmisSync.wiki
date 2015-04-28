@@ -9,7 +9,7 @@ In the CmisSync menu, click on the menu for the synchronized folder, and click o
 
 ![CmisSync: Remove folder from synchronization](http://i.imgur.com/CRmPOGv.png)
 
-You might need to restart CmisSync.
+Then restart CmisSync.
 
 # Manually
 
