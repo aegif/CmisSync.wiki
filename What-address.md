@@ -38,7 +38,6 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 
 Not on-premise:
 
-* Google Drive: `https://cmis.cloudoku.com/atom` (third-party gateway)
 * Lotus Live: `https://apps.lotuslive.com/files/basic/cmis/my/servicedoc` (official gateway)
 * OpenText ELS 10.2.0: `http://ec2-184-72-233-127.compute-1.amazonaws.com/ot-cmisatom/atom` (third-party gateway)
 * (please add if you know more)
