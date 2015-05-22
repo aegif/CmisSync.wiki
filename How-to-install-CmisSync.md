@@ -50,4 +50,4 @@ If you want to investigate further, you can watch the log in real-time using [Ba
 
 ### If things break, how to reset?
 
-Please follow the [[Reset settings|reset instructions]].
+Please follow the [[reset instructions|Reset settings]].
