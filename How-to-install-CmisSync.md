@@ -50,10 +50,4 @@ If you want to investigate further, you can watch the log in real-time using [Ba
 
 ### If things break, how to reset?
 
-If you want to reset everything locally, so that you can start again from scratch, please do the following:
-
-1. Stop CmisSync.
-2. Delete all folders under `C:\Users\nico\CmisSync` (replace `nico` with your user name). First make sure that all of your work is saved on the server or at another location than the one you delete.
-3. Delete all of the files in the `C:\Users\nico\AppData\Roaming\cmissync\` folder (replace `nico` with your user name).
-4. Start CmisSync.
-5. You now have zero remote folders configured. Use the "Add remote folder" menu to add some.
+Please follow the [[Reset settings|reset instructions]].
