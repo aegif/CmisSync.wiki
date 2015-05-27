@@ -47,22 +47,31 @@ TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even bette
 ```
 mkdir cmissync_2.0-0
 cd cmissync_2.0-0
-mkdir -p usr/local/bin
-cp /usr/local/bin/cmissync usr/local/bin/
-mkdir usr/local/lib
-cp -r /usr/local/lib/cmissync usr/local/lib/
-mkdir usr/local/share
-cp -r /usr/local/share/cmissync/ usr/local/share/
-mkdir usr/local/share/applications
-cp /usr/local/share/applications/cmissync.desktop usr/local/share/applications/
-cp -r ../build/DEBIAN .
+
+# Copy and paste the following block to be executed in one go:
+cp -r ../build/DEBIAN . \
+&& rsync -aR /usr/local/bin/cmissync . \
+&& rsync -aR /usr/local/lib/cmissync . \
+&& rsync -aR /usr/local/share/cmissync . \
+&& rsync -aR /usr/local/share/applications/cmissync.desktop . \
+&& rsync -aR /usr/local/share/icons/hicolor/16x16/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/hicolor/22x22/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/hicolor/24x24/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/hicolor/24x24/status/process-syncing-* . \
+&& rsync -aR /usr/local/share/icons/hicolor/32x32/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/hicolor/48x48/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/hicolor/256x256/apps/app-cmissync.png . \
+&& rsync -aR /usr/local/share/icons/ubuntu-mono-dark/status/24/process-syncing-* . \
+&& rsync -aR /usr/local/share/icons/ubuntu-mono-light/status/24/process-syncing-* . \
+&& vim DEBIAN/control
+
 cd ..
 ```
 
 6) Update the version number in `cmissync_2.0-0/DEBIAN/control` and run:
 
 ```
-dpkg-deb --build cmissync_2.0-0
+fakeroot dpkg-deb --build cmissync_2.0-0
 ```
 
 # Mac
