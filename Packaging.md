@@ -29,16 +29,20 @@ But not sure how to create the bootstrapper.
 
 1. Modify the version number in `configure.ac`.
 2. [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)
-1. Copy DotCMIS.dll from external location to Extras/
-2. Run `make dist` (this produces a tar.bz2 archive)
-3. Run `rpmbuild -ta cmissync-<version>.tar.bz2`
+3. Copy DotCMIS.dll from external location to Extras/
+4. Run `make dist` (this produces a tar.bz2 archive)
+5. Run `rpmbuild -ta cmissync-<version>.tar.bz2`
 
 # Linux DEB
 
 Based on http://ubuntuforums.org/showthread.php?t=910717  
 TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even better build from Debian source package
 
-Build CmisSync normally, including `make install`, then copy all installed files:
+1) Modify the version number in `configure.ac`.
+2) [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)
+3) Copy DotCMIS.dll from external location to Extras/
+4) Build CmisSync normally, including `make install`
+5) Copy all installed files using these commands:
 
 ```
 mkdir cmissync_2.0-0
@@ -55,9 +59,11 @@ cp -r ../build/DEBIAN .
 cd ..
 ```
 
-Then update the version number in `cmissync_2.0-0/DEBIAN/control` and run:
+6) Update the version number in `cmissync_2.0-0/DEBIAN/control` and run:
 
+```
 dpkg-deb --build cmissync_2.0-0
+```
 
 # Mac
 
