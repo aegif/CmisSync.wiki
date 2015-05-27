@@ -38,10 +38,10 @@ But not sure how to create the bootstrapper.
 Based on http://ubuntuforums.org/showthread.php?t=910717  
 TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even better build from Debian source package
 
-1) Modify the version number in `configure.ac`.
-2) [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)
-3) Copy DotCMIS.dll from external location to Extras/
-4) Build CmisSync normally, including `make install`
+1) Modify the version number in `configure.ac`.  
+2) [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)  
+3) Copy DotCMIS.dll from external location to `Extras/`  
+4) Build CmisSync normally, including `make install`  
 5) Copy all installed files using these commands:
 
 ```
