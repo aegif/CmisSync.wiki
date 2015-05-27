@@ -45,11 +45,14 @@ TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even bette
 5) Copy all installed files using these commands:
 
 ```
-mkdir cmissync_2.0-0
-cd cmissync_2.0-0
+# Set the version number here to be used for the package
+# This is also used to automatically modify the version number in the DEBIAN/control file:
+VER=2.4-0
 
-# Copy and paste the following block to be executed in one go:
-cp -r ../build/DEBIAN . \
+# Copy and paste the following block to get everything prepared in one go:
+mkdir cmissync_${VER} \
+&& cd cmissync_${VER} \
+&& cp -r ../build/DEBIAN . \
 && rsync -aR /usr/local/bin/cmissync . \
 && rsync -aR /usr/local/lib/cmissync . \
 && rsync -aR /usr/local/share/cmissync . \
@@ -63,15 +66,16 @@ cp -r ../build/DEBIAN . \
 && rsync -aR /usr/local/share/icons/hicolor/256x256/apps/app-cmissync.png . \
 && rsync -aR /usr/local/share/icons/ubuntu-mono-dark/status/24/process-syncing-* . \
 && rsync -aR /usr/local/share/icons/ubuntu-mono-light/status/24/process-syncing-* . \
-&& vim DEBIAN/control
-
-cd ..
+&& sed -i "s_^Version: .*_Version: ${VER}_" DEBIAN/control \
+&& cat DEBIAN/control \
+&& cd ..
 ```
 
-6) Update the version number in `cmissync_2.0-0/DEBIAN/control` and run:
+6) Check the output - if still necessary, update the version number in `cmissync_${VER}/DEBIAN/control`  
+7) To build the package, run:
 
 ```
-fakeroot dpkg-deb --build cmissync_2.0-0
+fakeroot dpkg-deb --build cmissync_${VER}
 ```
 
 # Mac
