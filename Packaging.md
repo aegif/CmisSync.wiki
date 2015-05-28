@@ -42,15 +42,18 @@ TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even bette
 2) [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)  
 3) Copy DotCMIS.dll from external location to `Extras/`  
 4) Build CmisSync normally, including `make install`  
-5) Copy all installed files using these commands:
+5) Copy and paste the following block to copy all installed files and build the package:
 
 ```
-# Set the version number here to be used for the package
-# This is also used to automatically modify the version number in the DEBIAN/control file:
-VER=2.4-0
-
-# Copy and paste the following block to get everything prepared in one go:
-mkdir cmissync_${VER} \
+CAC_VER=$( grep m4_define\(\\[cmissync_version\\] configure.ac | cut -d] -f2 | cut -d[ -f2 ) \
+&& MAJ=$( echo "${CAC_VER}" | cut -d. -f1 ) \
+&& MIN=$( echo "${CAC_VER}" | cut -d. -f2 ) \
+&& REV=$( echo "${CAC_VER}" | cut -d. -f3 ) \
+&& CAC_VER_MOD=$( echo "${MAJ}.${MIN}-${REV}" ) \
+&& echo \
+&& read -p "Version number based on configure.ac is [${CAC_VER_MOD}] - press ENTER to use this or type in a different version no: " VER \
+&& if [ -z "${VER}" ]; then VER="${CAC_VER_MOD}"; fi \
+&& mkdir cmissync_${VER} \
 && cd cmissync_${VER} \
 && cp -r ../build/DEBIAN . \
 && rsync -aR /usr/local/bin/cmissync . \
@@ -67,13 +70,14 @@ mkdir cmissync_${VER} \
 && rsync -aR /usr/local/share/icons/ubuntu-mono-dark/status/24/process-syncing-* . \
 && rsync -aR /usr/local/share/icons/ubuntu-mono-light/status/24/process-syncing-* . \
 && sed -i "s_^Version: .*_Version: ${VER}_" DEBIAN/control \
+&& echo \
 && cat DEBIAN/control \
-&& cd ..
+&& cd .. \
+&& echo \
+&& fakeroot dpkg-deb --build cmissync_${VER}
 ```
 
-6) Check the output - if still necessary, update the version number in `cmissync_${VER}/DEBIAN/control`  
-7) To build the package, run:
-
+6) The package is already built but check the output - if still necessary, update the version number in `cmissync_${VER}/DEBIAN/control` and then rebuild the package:
 ```
 fakeroot dpkg-deb --build cmissync_${VER}
 ```
