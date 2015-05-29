@@ -50,8 +50,7 @@ build/deb-creator.sh
 
 6) The package is built in the `build` directory but check the output - if for some reason necessary, update the version number in `build/cmissync_${VER}/DEBIAN/control` and then rebuild the package:
 ```
-cd build
-fakeroot dpkg-deb --build cmissync_${VER}
+fakeroot dpkg-deb --build build/cmissync_${VER}
 ```
 Where `${VER}` is the version number that was used to build the package during the script.
 
