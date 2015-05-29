@@ -42,45 +42,18 @@ TODO: Investigate http://www.asic-linux.com.mx/~izto/checkinstall/ or even bette
 2) [Rebuild](https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md) (from `make -f Makefile.am`)  
 3) Copy DotCMIS.dll from external location to `Extras/`  
 4) Build CmisSync normally, including `make install`  
-5) Copy and paste the following block to copy all installed files and build the package:
+5) Build the deb:
 
 ```
-CAC_VER=$( grep m4_define\(\\[cmissync_version\\] configure.ac | cut -d] -f2 | cut -d[ -f2 ) \
-&& MAJ=$( echo "${CAC_VER}" | cut -d. -f1 ) \
-&& MIN=$( echo "${CAC_VER}" | cut -d. -f2 ) \
-&& REV=$( echo "${CAC_VER}" | cut -d. -f3 ) \
-&& CAC_VER_MOD=$( echo "${MAJ}.${MIN}-${REV}" ) \
-&& echo \
-&& read -p "Version number based on configure.ac is [${CAC_VER_MOD}] - press ENTER to use this or type in a different version no: " VER \
-&& if [ -z "${VER}" ]; then VER="${CAC_VER_MOD}"; fi \
-&& mkdir cmissync_${VER} \
-&& cd cmissync_${VER} \
-&& cp -r ../build/DEBIAN . \
-&& rsync -aR /usr/local/bin/cmissync . \
-&& rsync -aR /usr/local/lib/cmissync . \
-&& rsync -aR /usr/local/share/cmissync . \
-&& rsync -aR /usr/local/share/applications/cmissync.desktop . \
-&& rsync -aR /usr/local/share/icons/hicolor/16x16/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/hicolor/22x22/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/hicolor/24x24/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/hicolor/24x24/status/process-syncing-* . \
-&& rsync -aR /usr/local/share/icons/hicolor/32x32/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/hicolor/48x48/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/hicolor/256x256/apps/app-cmissync.png . \
-&& rsync -aR /usr/local/share/icons/ubuntu-mono-dark/status/24/process-syncing-* . \
-&& rsync -aR /usr/local/share/icons/ubuntu-mono-light/status/24/process-syncing-* . \
-&& sed -i "s_^Version: .*_Version: ${VER}_" DEBIAN/control \
-&& echo \
-&& cat DEBIAN/control \
-&& cd .. \
-&& echo \
-&& fakeroot dpkg-deb --build cmissync_${VER}
+build/deb-creator.sh
 ```
 
-6) The package is already built but check the output - if still necessary, update the version number in `cmissync_${VER}/DEBIAN/control` and then rebuild the package:
+6) The package is built in the `build` directory but check the output - if for some reason necessary, update the version number in `build/cmissync_${VER}/DEBIAN/control` and then rebuild the package:
 ```
+cd build
 fakeroot dpkg-deb --build cmissync_${VER}
 ```
+Where `${VER}` is the version number that was used to build the package during the script.
 
 # Mac
 
