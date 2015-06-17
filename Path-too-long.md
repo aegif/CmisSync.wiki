@@ -9,3 +9,6 @@ Example: Folder `TheRootFolderWithAVeryLongName` contains two sub-folders `First
 and `SecondSubfolderWithAVeryLongNameToo`.
 
 In this example, rather than synchronizing `TheRootFolderWithAVeryLongName`, synchronize `FirstSubfolderWithAVeryLongNameToo` and `SecondSubfolderWithAVeryLongNameToo`.
+
+# Discussion
+Better ideas on how to solve this problem are welcome [here](https://github.com/aegif/CmisSync/issues/107).
