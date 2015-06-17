@@ -6,4 +6,6 @@ Consequence: When syncing a folder that has many sub-folders with long names, yo
 If a path is too long, a solution can be to split into several synchronized folders.
 
 Example: Folder "TheRootFolderWithAVeryLongName" contains two sub-folders "FirstSubfolderWithAVeryLongNameToo"
-and "SecondSubfolderWithAVeryLongNameToo". In this example, rather than synchronizing "TheRootFolderWithAVeryLongName", synchronize "FirstSubfolderWithAVeryLongNameToo" and "SecondSubfolderWithAVeryLongNameToo".
+and "SecondSubfolderWithAVeryLongNameToo".
+
+In this example, rather than synchronizing "TheRootFolderWithAVeryLongName", synchronize "FirstSubfolderWithAVeryLongNameToo" and "SecondSubfolderWithAVeryLongNameToo".
