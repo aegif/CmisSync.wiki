@@ -1,3 +1,5 @@
+Note: This procedure will remove the local content of your computer's CmisSync folder. It will not delete anything on the server.
+
 ### How to reset CmisSync settings on Windows
 
 0. Stop CmisSync
