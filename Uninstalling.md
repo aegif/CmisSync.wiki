@@ -1,3 +1,5 @@
+IMPORTANT: Your synchronized folders are safe even when uninstalling/reinstalling. If you really want to remove your synchronized folders and your configuration, see [[Reset settings]].
+
 ### Windows
 
 Simply uninstall CmisSync through the Windows Control Panel.
