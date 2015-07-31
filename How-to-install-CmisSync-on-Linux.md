@@ -1,4 +1,10 @@
-There is no installer yet, so please follow the instructions here:
+# Installing
+
+Ubuntu and Debian users can download the .deb file at http://CmisSync.com and install it by double-clicking it.
+
+RedHat and Fedora users can download a .rpm file at https://bitbucket.org/aegif/cmissync/downloads and install it by double-clicking it.
+
+# Building from source
 
 https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
 
