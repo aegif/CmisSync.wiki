@@ -12,6 +12,8 @@ The synchronization algorithm itself can be found in the [Cmis.Lib/Sync folder](
 
 # config.xml
 
+Important: Always back up your synchronized documents somewhere else before attempting to modify this file manually, as it could result in loss of data (including on the server).
+
 CmisSync's config file can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\config.xml` (replace `nico` with your user name. Note: Configure Windows to show hidden files, otherwise you might not see `AppData`).
 
 It contains, for each CMIS folder:
