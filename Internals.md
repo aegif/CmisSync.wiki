@@ -65,6 +65,8 @@ Full example:
 </CmisSync>
 ```
 
+On Windows, never change the drive of a folder (for instance from C: to D:) as it is also stored in the SQLite database.
+
 # Load tests
 Here are a few tests that someone should perform to ensure CmisSync can be used in all circumstances. Feel free to add more test ideas! Thanks in advance to anyone who performs these tests, please let us know about whether it works on the forum/Twitter/email.
 - Very large file
