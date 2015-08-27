@@ -20,6 +20,7 @@ Administrator:
 * [[Using CmisSync with IBM FileNet Content Engine]]
 
 Developer:
+* [[Contributors Agreement]]
 * [[Getting started with CmisSync development]]
 * [[Unit tests]]
 * [[Internals]]
