@@ -1,0 +1,1 @@
+By sending us patches and pull requests, you assign to us (Aegif) all right, title, and interest worldwide in all copyright covering the contribution.
