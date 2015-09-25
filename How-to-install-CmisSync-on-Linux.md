@@ -1,10 +1,9 @@
 # Installing
 
-First, install the package `libmono-sqlite4.0-cil` (the name might be a bit different but will include both `mono` and `sqlite`).
+First, install the packages `libmono-sqlite4.0-cil` and `libgtk2.0-cil` (the names might be a bit different depending on your distribution).
 
-Ubuntu and Debian users can download the .deb file at http://CmisSync.com and install it by double-clicking it.
-
-RedHat and Fedora users can download an experimental .rpm file at https://bitbucket.org/aegif/cmissync/downloads and install it by double-clicking it.
+- Ubuntu and Debian: Download the .deb file at http://CmisSync.com and install it by double-clicking it.
+- RedHat and Fedora: Download the latest experimental .rpm file at https://bitbucket.org/aegif/cmissync/downloads and install it by double-clicking it.
 
 # Building from source
 
@@ -12,6 +11,6 @@ https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
 
 # Troubleshooting
 
-The log file is:
+The log file is at:
 
     /home/<youruser>/.config/cmissync/debug_log.txt
