@@ -11,7 +11,7 @@ User:
 * [[How CmisSync handles conflicts]] ([[ja|コンフリクト(競合)発生時の処理]] [[fr|Comment CmisSync gère les conflits]])
 * [[Reset settings]]
 * [[Uninstalling]] ([[ja|アンインストール]])
-* [[Command-Line CmisSync on Mac]]
+* [[Command-Line CmisSync]]
 
 Administrator:
 * [[Improving performance]]
