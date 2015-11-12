@@ -1,8 +1,12 @@
+# The problem
+
 A few users have reported that the CmisSync icon stops appearing in the task bar a few days after having installed FreeFileSync.
 
-It seems that FreeFileSync sometimes removes the permissions of your `C:\Users\<youruser>\` folder, it is a bug of FreeFileSync. These corrupted permissions prevent CmisSync from starting correctly.
+A bug in FreeFileSync makes it sometimes remove the permissions of your `C:\Users\<youruser>\` folder. These corrupted permissions prevent CmisSync from starting correctly.
 
-The solution is to restore the permissions. The steps should be something like this:
+# The solution
+
+The solution is to fix the FreeFileSync corruption by restoring the permissions. The steps should be something like this:
 
 Step 1: Right-click on `C:\Users`, choose `Properties`:
 
