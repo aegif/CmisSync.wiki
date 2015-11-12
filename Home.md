@@ -9,7 +9,6 @@ User:
 * [[What address]] ([[ja|CMISサーバーのアドレス]])
 * [[Remove a synchronized folder]] ([[ja|フォルダを同期対象から除外する]])
 * [[How CmisSync handles conflicts]] ([[ja|コンフリクト(競合)発生時の処理]] [[fr|Comment CmisSync gère les conflits]])
-* [[The CmisSync icon does not appear]]
 * [[Reset settings]]
 * [[Uninstalling]] ([[ja|アンインストール]])
 * [[Command-Line CmisSync]]
