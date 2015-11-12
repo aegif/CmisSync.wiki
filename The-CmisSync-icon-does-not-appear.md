@@ -4,8 +4,18 @@ It seems that FreeFileSync sometimes removes the permissions of your `C:\Users\<
 
 The solution is to restore the permissions. The steps should be something like this:
 
-![](http://i.imgur.com/s7P8ESN.png)
+Step 1: Right-click on `C:\Users`, choose `Properties`:
 
-![](http://i.imgur.com/A8Cz7jO.png)
+![](http://i.imgur.com/6UjRwdB.png)
 
-![](http://i.imgur.com/uzODDsz.png)
+Step 2: In the `Security` tab, click `Advanced`:
+
+![](http://i.imgur.com/VT5IB9l.png)
+
+Step 3: In the `Owner` tab, click `Edit`:
+
+![](http://i.imgur.com/JjqnXT5.png)
+
+Step 4: Select your user, enable the `Replace owner on subcontainers and objects` checkbox, and press `OK`.
+
+Step 5: Reboot the computer.
