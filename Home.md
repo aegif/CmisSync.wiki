@@ -9,7 +9,7 @@
 * [[How CmisSync handles conflicts]] ([[fr|Comment CmisSync gère les conflits]], [[ja|コンフリクト(競合)発生時の処理]])
 * [[Reset settings]]
 * [[Uninstalling]] ([[ja|アンインストール]])
-* [[Command-line CmisSync|Command-Line CmisSync]]
+* [[Command-Line CmisSync]]
 
 # Administrator documentation
 
