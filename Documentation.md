@@ -1,7 +1,5 @@
-Welcome to the [CmisSync](http://cmissync.com) wiki, feel free to edit mistakes, add you own tips, etc!
+# User documentation
 
----
-User:
 * [[How to install CmisSync]] ([[ja|インストール方法]])
 * [[How to install CmisSync on Mac OS X]]
 * [[How to install CmisSync on Linux]]
@@ -13,13 +11,15 @@ User:
 * [[Uninstalling]] ([[ja|アンインストール]])
 * [[Command-Line CmisSync]]
 
-Administrator:
+# Administrator documentation
+
 * [[Improving performance]]
 * [[Making each change a new version]]
 * [[How to enable CMIS' ChangeLog feature on Alfresco]]
 * [[Using CmisSync with IBM FileNet Content Engine]]
 
-Developer:
+#Developer documentation
+
 * [[Contributors Agreement]]
 * [[Getting started with CmisSync development]]
 * [[Unit tests]]
