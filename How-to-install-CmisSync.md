@@ -31,12 +31,14 @@ If installation fails, please [enable MSI debug](https://support.microsoft.com/k
 
 ### Crash or strange behavior
 
+Common problems:
+
 * [[Antivirus problems]]
 * [[The CmisSync icon does not appear]]
 * [[Solve the error: Sorry, CmisSync can not find a CMIS server at this address]]
 * [[Path too long]]
 
-If CmisSync crashes or behaves strangely, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new).  
+If there is another problem or if CmisSync crashes, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new).  
 Please:
 
 1. Attach the log file. CmisSync's log file can usually be found at `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with your user name. Note: Configure Windows to [show hidden files](http://windows.microsoft.com/en-us/windows/show-hidden-files), otherwise you might not see `AppData`).
