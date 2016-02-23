@@ -31,7 +31,7 @@ Common problems:
 
 * [[Antivirus problems]]
 * [[The CmisSync icon does not appear]]
-* [[Solve the error: Sorry, CmisSync can not find a CMIS server at this address]]
+* [[Sorry, CmisSync can not find a CMIS server at this address|Solve the error: Sorry, CmisSync can not find a CMIS server at this address]]
 * [[Path too long]]
 
 If there is another problem or if CmisSync crashes, please [create an issue report here](https://github.com/nicolas-raoul/CmisSync/issues/new).  
