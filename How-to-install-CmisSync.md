@@ -4,8 +4,8 @@
 
 ## Usage
 
-* [Tutorial for Alfresco](http://cmissync.com/alfresco) ([French](http://cmissync.com/alfresco-fr), [Japanese](http://cmissync.com/alfresco-ja))
-* [Tutorial for Nuxeo](http://cmissync.com/nuxeo) ([French](http://cmissync.com/nuxeo-fr))
+* [Tutorial for Alfresco](http://cmissync.com/alfresco) ([fr](http://cmissync.com/alfresco-fr), [ja](http://cmissync.com/alfresco-ja))
+* [Tutorial for Nuxeo](http://cmissync.com/nuxeo) ([fr](http://cmissync.com/nuxeo-fr))
 * [Tutorial for SharePoint](http://cmissync.com/sharepoint)
 * [Tutorial for Documentum](http://cmissync.com/documentum)
 
