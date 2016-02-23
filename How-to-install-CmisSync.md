@@ -45,7 +45,7 @@ Please:
 
 ![Show CmisSync version](http://i.imgur.com/PNndhdT.png)
 
-Thanks a lot for helping us improve CmisSync!
+Thanks you for helping us improve CmisSync!
 
 If you want to investigate further, you can watch the log in real-time using [BareTail](http://www.baremetalsoft.com/baretail/) or by typing the following command in PowerShell:
 
