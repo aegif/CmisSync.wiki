@@ -16,6 +16,6 @@ https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
 
 # Troubleshooting
 
-The log file is at:
+Watch the log file in real time like this:
 
-    /home/<youruser>/.config/cmissync/debug_log.txt
+    tail -f /home/<youruser>/.config/cmissync/debug_log.txt
