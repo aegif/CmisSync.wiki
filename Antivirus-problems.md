@@ -8,6 +8,8 @@ Go to https://submit.symantec.com/whitelist/isv/
 
 Upload or provide a link to CmisSync (better provide a link, to avoid infection by any actual virus that might be present on your local computer)
 
-Fill the form like this: ![](http://i.imgur.com/6AIL71g.png)
+Fill the form as seen below:
 
-And submit.
+![](http://i.imgur.com/6AIL71g.png)
+
+Then submit.
