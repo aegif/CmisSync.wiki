@@ -13,3 +13,11 @@ Some antivirus programs allow only software that has been white-listed in advanc
 ![](http://i.imgur.com/6AIL71g.png)
 
 4) Then submit. White-listing can take up to a day. Thank you!
+
+# Avast
+
+When the Avast popup comes, click on `Report the file as a false positive`:
+
+![Avast report false positive](http://i.imgur.com/m0V5oKw.jpg)
+
+Alternatively, fill the web form: https://www.avast.com/false-positive-file-form.php
