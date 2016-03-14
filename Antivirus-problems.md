@@ -6,7 +6,7 @@ Some antivirus programs allow only software that has been white-listed in advanc
 
 Go to https://submit.symantec.com/whitelist/isv/
 
-Upload or provide a link to CmisSync (better provide a link, to avoid local infection)
+Upload or provide a link to CmisSync (better provide a link, to avoid infection by any actual virus that might be present on your local computer)
 
 Fill the form like this: ![](http://i.imgur.com/6AIL71g.png)
 
