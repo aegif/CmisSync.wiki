@@ -5,7 +5,7 @@
 1. Install Git (Windows users: http://windows.github.com)
 2. Fork https://github.com/aegif/CmisSync
 3. Git clone to your local computer.
-4. Initialize git submodule (OpenDataSpaceDotCMIS) and fetch the data.
+4. Run the following (in order to get OpenDataSpaceDotCMIS).
 ```
 git submodule init
 git submodule update
