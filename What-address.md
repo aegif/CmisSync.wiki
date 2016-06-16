@@ -25,7 +25,7 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 * eXo Platform: `http://<host>/portal/rest/cmisatom`
 * IBM Connections: `https://<host>/files/basic/cmis/my/servicedoc`
 * IBM FileNet: `http://<host>/p8cmis/resources/Service`
-* LogicalDOC: `http://<host>/logicaldoc/service/cmis`
+* [LogicalDOC](http://www.logicaldoc.com): `http://<host>/logicaldoc/service/cmis`
 * Magnolia: `http://<host>/<contextPath>/.magnolia/cmisatom/`
 * Microsoft SharePoint 2010: `http://<host>/_vti_bin/ListData.svc` (CMIS not available on Foundation)
 * Microsoft SharePoint 2013: `http://<host>/_vti_bin/cmis/rest?getRepositories` (CMIS not available on Foundation)
