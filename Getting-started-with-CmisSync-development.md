@@ -3,10 +3,10 @@
 # Common steps for all platforms
 
 1. Install Git (Windows users: http://windows.github.com)
-2. Fork https://github.com/aegif/CmisSync
-3. Git clone to your local computer.
-4. Run the following (in order to get DotCMIS).
+2. In the Git console, type the following commands:
 ```
+git clone https://github.com/aegif/CmisSync.git
+cd CmisSync
 git submodule init
 git submodule update
 ```
