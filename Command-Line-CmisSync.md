@@ -1,4 +1,4 @@
-CmisSync can be run without the UI.
+CmisSync can be run without the graphical user interface.
 
 Usage: `CmisSync.Console.exe`
 
