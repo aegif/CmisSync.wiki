@@ -19,7 +19,7 @@
 * [[Using CmisSync with IBM FileNet Content Engine]]
 * [[Command Line CmisSync]]
 
-#Developer documentation
+# Developer documentation
 
 * [[Contributors Agreement]]
 * [[Getting started with CmisSync development]]
