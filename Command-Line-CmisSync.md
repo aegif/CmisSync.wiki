@@ -15,7 +15,7 @@ To configure new synchronized folders, you can either:
 
 - Start the normal CmisSync GUI and use the Add Synchronized Folder wizard
 - Use the wizard on another computer and copy the XML file (you will need to edit the password)
-- Write the XML from scratch, here is a sample:
+- Write the XML `C:\Users\theuser\AppData\Roaming\cmissync\config.xml` from scratch, here is a sample (replace `theuser` with your user name):
 
 ```
 <?xml version="1.0" encoding="utf-8"?>
