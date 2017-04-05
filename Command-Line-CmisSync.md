@@ -69,3 +69,5 @@ To configure new synchronized folders, you can either:
   </folders>
 </CmisSync>
 ```
+
+For the last two methods, you must create the local folder (for instance `C:\Users\theuser\CmisSync\projectA`) of each `<folder>` block manually before starting for the first time.
