@@ -64,7 +64,7 @@ To configure new synchronized folders, you can either:
       <password>thepassword</password>
       <issuspended>false</issuspended>
       <syncatstartup>true</syncatstartup>
-      <pollinterval>3600000</pollinterval>
+      <pollinterval>5000</pollinterval>
     </folder>
   </folders>
 </CmisSync>
