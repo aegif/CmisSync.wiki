@@ -11,7 +11,7 @@ You can also choose a particular synchronized folder(s):
 CmisSync.Console.exe MyFolder
 CmisSync.Console.exe MyFolder1 MyFolder2
 ```
-The identifiers can be found in your config.xml file.
+The identifiers can be found in your `config.xml` file.
 
 The log file is the same as the normal CmisSync application, which is usually: `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with the name of the user under which CmisSync.Console.exe` is being run).
 
