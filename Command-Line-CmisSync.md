@@ -60,7 +60,7 @@ To configure new synchronized folders, you can either:
   </log4net>
   <folders>
     <folder>
-      <name>projectA</name>
+      <name>ProjectA</name>
       <path>C:\Users\nico\CmisSync\ProjectA</path>
       <url>http://server:8080/alfresco/api/-default-/public/cmis/versions/1.1/atom</url>
       <repository>-default-</repository>
@@ -72,7 +72,7 @@ To configure new synchronized folders, you can either:
       <pollinterval>5000</pollinterval>
     </folder>
     <folder>
-      <name>projectB</name>
+      <name>ProjectB</name>
       <path>C:\Users\nico\CmisSync\ProjectB</path>
       <url>http://server:8080/alfresco/api/-default-/public/cmis/versions/1.1/atom</url>
       <repository>-default-</repository>
