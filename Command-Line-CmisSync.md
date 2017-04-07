@@ -6,7 +6,7 @@ Usage: `CmisSync.Console.exe`
 
 `CmisSync.Console.exe` synchronizes all configured folders once, then exits.
 
-You can also choose a particular synchronized folder(s):
+You can also choose to synchronize one or more particular synchronized folder(s):
 ```
 CmisSync.Console.exe ProjectA
 CmisSync.Console.exe ProjectA ProjectB
