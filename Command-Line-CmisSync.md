@@ -1,6 +1,6 @@
 CmisSync can be run without the graphical user interface.
 
-== Usage ==
+# Usage
 
 Usage: `CmisSync.Console.exe`
 
@@ -15,7 +15,7 @@ The identifiers can be found in your config.xml file.
 
 The log file is the same as the normal CmisSync application, which is usually: `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with the name of the user under which CmisSync.Console.exe` is being run).
 
-===Automation===
+## Automation
 
 If you want to synchronize every 5 minutes, for instance, please call `CmisSync.Console.exe` from a scheduling software like [cron](https://en.wikipedia.org/wiki/Cron) on Linux/Mac or [Scheduled Tasks](http://windows.microsoft.com/en-US/windows/schedule-task#1TC=windows-7) on Windows.
 
@@ -26,7 +26,7 @@ If you want to synchronize every 5 minutes, for instance, please call `CmisSync.
 
 You can use that exit code in a script to create an alert, 
 
-== Configuration ==
+## Configuration
 
 To configure new synchronized folders, you can either:
 
