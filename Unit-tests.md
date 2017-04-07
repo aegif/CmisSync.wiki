@@ -1,8 +1,10 @@
 To run the CmisSync unit tests:
 
-1. Create file `SparkleShare/TestLibrary/test-servers.json` as explained in the header of [CmisSyncTest.cs](https://github.com/aegif/CmisSync/blob/master/CmisSync/TestLibrary/CmisSyncTests.cs)
-2. Compile the CmisSync solution.
-3. Run NUnit.
+1. Create file `CmisSync/TestLibrary/test-servers.json` as explained in the header of [CmisSyncTest.cs](https://github.com/aegif/CmisSync/blob/master/CmisSync/TestLibrary/CmisSyncTests.cs)
+2. Rebuild the CmisSync solution.
+3. Run the tests:
+    - Visual Studio 2010: Download [the latest 2.x release](https://launchpad.net/nunitv2/trunk/2.6.3/+download/NUnit-2.6.3.zip) and run `nunit.exe`
+    - Visual Studio 2012 or above: Install [NUnit 2 Test Adapter](https://marketplace.visualstudio.com/items?itemName=NUnitDevelopers.NUnitTestAdapter), open Test > Windows > Test Explorer, rebuild the solution, the tests should appear and you can run them by pressing "Run all".
 
 
 ***
