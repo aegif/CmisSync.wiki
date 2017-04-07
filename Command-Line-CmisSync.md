@@ -1,8 +1,10 @@
 CmisSync can be run without the graphical user interface.
 
+== Usage ==
+
 Usage: `CmisSync.Console.exe`
 
-It runs only one synchronization cycle. To synchronize every 5 minutes for instance, please call `CmisSync.Console.exe` from a scheduling software like [cron](https://en.wikipedia.org/wiki/Cron) on Linux/Mac and [Scheduled Tasks](http://windows.microsoft.com/en-US/windows/schedule-task#1TC=windows-7) on Windows.
+`CmisSync.Console.exe` synchronizes once, then exits.
 
 You can also choose a particular synchronized folder(s):
 ```
@@ -10,6 +12,21 @@ CmisSync.Console.exe MyFolder
 CmisSync.Console.exe MyFolder1 MyFolder2
 ```
 The identifiers can be found in your config.xml file.
+
+The log file is the same as the normal CmisSync application, which is usually: `C:\Users\nico\AppData\Roaming\cmissync\debug_log.txt` (replace `nico` with the name of the user under which CmisSync.Console.exe` is being run).
+
+===Automation===
+
+If you want to synchronize every 5 minutes, for instance, please call `CmisSync.Console.exe` from a scheduling software like [cron](https://en.wikipedia.org/wiki/Cron) on Linux/Mac or [Scheduled Tasks](http://windows.microsoft.com/en-US/windows/schedule-task#1TC=windows-7) on Windows.
+
+`CmisSync.Console.exe` returns a exit code:
+
+- 0 if synchronization was successful or not needed,
+- 1 if synchronization failed, or could not run.
+
+You can use that exit code in a script to create an alert, 
+
+== Configuration ==
 
 To configure new synchronized folders, you can either:
 
