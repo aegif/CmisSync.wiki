@@ -24,7 +24,7 @@ If you want to synchronize every 5 minutes, for instance, please call `CmisSync.
 - 0 if synchronization was successful or not needed,
 - 1 if synchronization failed, or could not run.
 
-You can use that exit code in a script to create an alert, 
+You can use that exit code in a script to trigger different actions, for instance send an alert.
 
 # Configuration
 
