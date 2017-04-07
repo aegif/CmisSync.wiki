@@ -4,7 +4,7 @@ CmisSync can be run without the graphical user interface.
 
 Usage: `CmisSync.Console.exe`
 
-`CmisSync.Console.exe` synchronizes once, then exits.
+`CmisSync.Console.exe` synchronizes all configured folders once, then exits.
 
 You can also choose a particular synchronized folder(s):
 ```
