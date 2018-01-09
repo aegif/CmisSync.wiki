@@ -4,6 +4,7 @@
 ### Enable CMIS Change Log for CmisSync ###
 audit.enabled=true
 audit.alfresco-access.enabled=true
+audit.alfresco-access.sub-actions.enabled=true
 audit.cmischangelog.enabled=true
 ```
 
