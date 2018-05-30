@@ -47,7 +47,7 @@ Please:
 
 Thanks you for helping us improve CmisSync!
 
-If you want to investigate further, you can watch the log in real-time using [BareTail](http://www.baremetalsoft.com/baretail/) or by typing the following command in PowerShell:
+If you want to investigate further, you can watch the log in real-time using [LogExpert](https://github.com/zarunbal/LogExpert/releases) or by typing the following command in PowerShell:
 
     Get-Content C:\Users\<YOUR-USER>\AppData\Roaming\cmissync\debug_log.txt -Wait
 
