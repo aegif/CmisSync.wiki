@@ -13,7 +13,9 @@ git submodule update
 
 # On Windows
 
-1. Install [Microsoft Visual C#](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express) (Express version is free)
+1. Install Microsoft Visual Studio (the Express version is free)
+2. Install WiX
+3. Install the WiX extension for Visual Studio
 2. Open Microsoft Visual C#
 3. Import CmisSync/Windows/CmisSync.sln
 4. Select the `CmisSync.Console` project and press `Build`
