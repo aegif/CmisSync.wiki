@@ -24,7 +24,7 @@ git submodule update
 
 # On Linux
 
-_Announce: Package maintainers wanted! Redhat, Ubuntu, etc._
+_Announcement: Package maintainers wanted! Redhat, Ubuntu, etc._
 
 1. Install as described here: https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
 2. Run: cmissync start
