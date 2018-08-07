@@ -12,7 +12,7 @@ First we need at least the following packages installed.
 
 # Building from source
 
-https://github.com/aegif/CmisSync/blob/master/CmisSync/Linux/README.md
+See [Getting started with CmisSync development](https://github.com/aegif/CmisSync/wiki/Getting-started-with-CmisSync-development)
 
 # Troubleshooting
 
