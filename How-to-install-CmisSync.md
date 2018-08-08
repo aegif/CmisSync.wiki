@@ -25,6 +25,9 @@ General tutorial:
 
 If installation fails, please [enable MSI debug](https://support.microsoft.com/kb/223300), reinstall, then find the installation log and send it to us at CmisSync@aegif.jp The log file is the latest file that can be found inside `AppData\Local\Temp` (in Windows Explorer enable Details view and sort by "modified date"). The file name is like `C:\Users\nico\AppData\Local\Temp\CmisSync_20140213135800_0_CmisSync.msi.log` or similar (Note: Configure Windows to [show hidden files](http://windows.microsoft.com/en-us/windows/show-hidden-files), otherwise you might not see `AppData`).
 
+### The tray icon does not appear
+CmisSync is accessible as a small icon in the notification area (also known as system tray). It is hidden by default, so please follow [this guide](https://www.computerhope.com/issues/ch000734.htm) to make it always visible (choose "Show icon and notifications).
+
 ### Crash or strange behavior
 
 Common problems:
