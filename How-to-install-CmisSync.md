@@ -28,12 +28,13 @@ If installation fails, please [enable MSI debug](https://support.microsoft.com/k
 ### The tray icon does not appear
 CmisSync is accessible as a small icon in the notification area (also known as system tray). It is hidden by default, so please follow [this guide](https://www.computerhope.com/issues/ch000734.htm) to make it always visible (choose "Show icon and notifications).
 
+If that does not fix the problem, please also see [[The CmisSync icon does not appear]].
+
 ### Crash or strange behavior
 
 Common problems:
 
 * [[Antivirus problems]]
-* [[The CmisSync icon does not appear]]
 * [[Sorry, CmisSync can not find a CMIS server at this address|Solve the error: Sorry, CmisSync can not find a CMIS server at this address]]
 * [[Path too long]]
 
