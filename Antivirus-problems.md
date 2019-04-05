@@ -21,3 +21,7 @@ When the Avast popup comes, click on `Report the file as a false positive`:
 ![Avast report false positive](http://i.imgur.com/m0V5oKw.jpg)
 
 Alternatively, fill the web form: https://www.avast.com/false-positive-file-form.php
+
+# Cylance
+
+Follow the instructions at https://support.cylance.com/s/article/Cylance-VirusTotal
