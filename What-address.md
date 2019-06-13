@@ -33,6 +33,7 @@ Here are the CMIS addresses for a few CMIS servers (just replace <host> with the
 * NemakiWare: `http://<host>/core/atom/bedroom`
 * Nuxeo: `http://<host>/nuxeo/atom/cmis`
 * OpenCMIS FileShare: `http://<host>/fileshare/atom`
+* [OpenKM](https://www.openkm.com/): `http://<host>/OpenKM/cmis/atom`
 * SAP NetWeaver Cloud Document Service: `http://<host>/<context>/atom`
 * xCMIS: `http://<host>/xcmis/rest/cmisatom`
 * (please add if you know more)
