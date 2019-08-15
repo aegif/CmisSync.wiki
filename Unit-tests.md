@@ -8,6 +8,8 @@
 
 Arguably, most "unit tests" could be called "integration tests" since they perform operation on a server. But they use normal unit test syntax.
 
+Debugging unit tests can be more convenient without the unit testing framework. This is the purpose of the [TestLibraryRunner](https://github.com/aegif/CmisSync/tree/master/CmisSync/TestLibraryRunner) project.
+
 # Internal tests
 
 Present in the [Internal](https://github.com/aegif/CmisSync/tree/master/CmisSync/TestLibrary/Internal) folder, they use the CmisSync.Lib library directly.
