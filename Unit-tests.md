@@ -1,6 +1,6 @@
 # How to run the CmisSync tests
 
-1. Create file `CmisSync/TestLibrary/test-servers.json` as explained in the header of [CmisSyncTest.cs](https://github.com/aegif/CmisSync/blob/master/CmisSync/TestLibrary/CmisSyncTests.cs)
+1. Create file `CmisSync/TestLibrary/test-servers.json` as explained in the header of [CmisSyncTest.cs](https://github.com/aegif/CmisSync/blob/master/CmisSync/TestLibrary/External/AbstractExternalTests.cs#L21)
 2. Rebuild the CmisSync solution.
 3. Run the tests:
     - Visual Studio 2010: Download [the latest 2.x release](https://launchpad.net/nunitv2/trunk/2.6.3/+download/NUnit-2.6.3.zip) and run `nunit.exe`
