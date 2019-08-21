@@ -18,6 +18,7 @@ git submodule update
 3. Install the WiX extension for Visual Studio
 2. Open Microsoft Visual C#
 3. Import CmisSync/Windows/CmisSync.sln
+3. Ensure that your `Solution Platforms` dropdown is set to `Any CPU` (rather than `Mixed platforms`)
 4. Select the `CmisSync.Console` project and press `Build`
 5. Select the whole solution and press `Build`
 6. Debug > Start debugging
